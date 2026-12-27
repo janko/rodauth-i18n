@@ -134,7 +134,7 @@ fr:
     password_is_one_of_the_most_common_message: est un mot de passe fréquemment utilisé
     password_label: Mot de passe
     password_not_changeable_yet_error_flash: Votre mot de passe ne peut pas encore être modifié
-    password_not_enough_character_groups_message: ne contient aucune majuscule, minuscule, ou chiffre
+    password_not_enough_character_groups_message: ne contient pas à la fois des majuscules, des minuscules et des chiffres
     password_same_as_previous_password_message: identique au mot de passe précédent
     password_too_many_repeating_characters_message: contient trop de caractères consécutifs identiques
     password_too_long_message: "%{password_maximum_length} caractères maximum"
@@ -262,11 +262,11 @@ fr:
     webauthn_invalid_webauthn_id_message: aucune clé WebAuthn trouvée avec l'identifiant fourni
     webauthn_login_error_flash: Erreur lors de l'authentification WebAuthn
     webauthn_not_setup_error_flash: Ce compte n'a pas activé l'authentification WebAuthn
-    webauthn_remove_button: Désactiver l'authentification WebAuthn
-    webauthn_remove_error_flash: Erreur lors de la désactivation
-    webauthn_remove_link_text: Désactiver l'authentification WebAuthn
-    webauthn_remove_notice_flash: L'authentification WebAuthn a été désactivée
-    webauthn_remove_page_title: Désactiver l'authentification WebAuthn
+    webauthn_remove_button: Supprimer un authentificateur WebAuthn
+    webauthn_remove_error_flash: Erreur lors de la suppression de l'authentificateur WebAuthn
+    webauthn_remove_link_text: Supprimer un authentificateur WebAuthn
+    webauthn_remove_notice_flash: L'authentificateur WebAuthn a été supprimé
+    webauthn_remove_page_title: Supprimer un authentificateur WebAuthn
     webauthn_setup_button: Activer l'authentification WebAuthn
     webauthn_setup_error_flash: Erreur lors de l'activation
     webauthn_setup_link_text: Activer l'authentification WebAuthn

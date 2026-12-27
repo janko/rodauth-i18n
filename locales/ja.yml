@@ -80,7 +80,7 @@ ja:
     no_matching_reset_password_key_error_flash: 'パスワードリセット中にエラーが発生しました: 無効または期限切れのリセットキーです'
     no_matching_unlock_account_key_error_flash: 'アカウントのロック解除中にエラーが発生しました: 無効または期限切れのロック解除キーです'
     no_matching_verify_account_key_error_flash: 'アカウント確認中にエラーが発生しました: 無効な確認キーです'
-    no_matching_verify_login_change_key_error_flash: 'ログイン変更の確認中にエラーが発生しました: 無効な変更確認キーです'
+    no_matching_verify_login_change_key_error_flash: 'ログインID変更の確認中にエラーが発生しました: 無効な変更確認キーです'
     non_json_request_error_message: JSON形式のリクエストのみ許可されています
     otp_already_setup_error_flash: TOTP認証は既に設定されています
     otp_auth_button: TOTPを使用して認証
@@ -134,7 +134,7 @@ ja:
     password_is_one_of_the_most_common_message: 最もよく使われるパスワードの1つです
     password_label: パスワード
     password_not_changeable_yet_error_flash: パスワードはまだ変更できません
-    password_not_enough_character_groups_message: 大文字、小文字、数字が含まれていません
+    password_not_enough_character_groups_message: 大文字、小文字、数字をすべて含める必要があります
     password_same_as_previous_password_message: 以前のパスワードと同じです
     password_too_many_repeating_characters_message: 同じ文字が連続して含まれすぎています
     password_too_long_message: 最大 %{password_maximum_length} 文字までです

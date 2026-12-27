@@ -2,13 +2,13 @@ es:
   rodauth:
     account_expiration_error_flash: No puede iniciar sesión en esta cuenta porque ha caducado
     active_sessions_error_flash: Esta sesión ha sido cerrada
-    add_recovery_codes_button: Agrega autenticación por códigos de recuperación
+    add_recovery_codes_button: Agregar autenticación por códigos de recuperación
     add_recovery_codes_error_flash: No se pueden agregar códigos de recuperación
-    add_recovery_codes_heading: "<h2>Agrega más Códigos de Recuperación</h2>"
+    add_recovery_codes_heading: "<h2>Agregar más Códigos de Recuperación</h2>"
     add_recovery_codes_page_title: Autenticación por Códigos de Recuperación
     already_an_account_with_this_login_message: ya existe una cuenta con este login
-    attempt_to_create_unverified_account_error_flash: La cuenta que intentaste crear está a la espera de verificación
-    attempt_to_login_to_unverified_account_error_flash: La cuenta con la que intentaste acceder está a la espera de verificación
+    attempt_to_create_unverified_account_error_flash: La cuenta que intentó crear está a la espera de verificación
+    attempt_to_login_to_unverified_account_error_flash: La cuenta con la que intentó acceder está a la espera de verificación
     change_login_button: Modificar Login
     change_login_error_flash: Hubo un error al modificar su login
     change_login_needs_verification_notice_flash: Se le ha enviado por email un enlace para verificar su modificación de login
@@ -16,7 +16,7 @@ es:
     change_login_page_title: Modificar Login
     change_password_button: Modificar contraseña
     change_password_error_flash: Hubo un error al modificar su contraseña
-    change_password_notice_flash: Tu contraseña fue modificada
+    change_password_notice_flash: Su contraseña fue modificada
     change_password_page_title: Cambiar Contraseña
     close_account_button: Cerrar cuenta
     close_account_email_subject: Cuenta cerrada
@@ -26,13 +26,13 @@ es:
     concurrent_password_update_message: una actualización simultánea de la contraseña impidió el cambio de contraseña
     confirm_password_button: Confirmar contraseña
     confirm_password_error_flash: Hubo un error al confirmar su contraseña
-    confirm_password_link_text: Ingresa una contraseña
+    confirm_password_link_text: Ingresar contraseña
     confirm_password_notice_flash: Su contraseña fue confirmada
     confirm_password_page_title: Confirmar Contraseña
     contains_null_byte_message: contiene un byte nulo
     create_account_button: Crear cuenta
     create_account_error_flash: Hubo un error al crear su cuenta
-    create_account_link_text: Crea una nueva cuenta
+    create_account_link_text: Crear una nueva cuenta
     create_account_notice_flash: Su cuenta fue creada
     create_account_page_title: Crear Cuenta
     email_auth_email_recently_sent_error_flash: Recientemente se le ha enviado un email con un enlace para iniciar sesión
@@ -46,7 +46,7 @@ es:
     expired_jwt_access_token_message: token de acceso JWT caducado
     global_logout_label: ¿Salir de todas las sesiones iniciadas?
     input_field_label_suffix: ''
-    invalid_jwt_format_error_message: Formato JWT no válido o reclamo en el encabezado de Autorización
+    invalid_jwt_format_error_message: Formato JWT o claim no válido en el encabezado Authorization
     invalid_password_message: contraseña no válida
     invalid_recovery_code_error_flash: Error de autenticación a través del código de recuperación
     invalid_recovery_code_message: Código de recuperación inválido
@@ -62,7 +62,7 @@ es:
     login_label: Login
     login_lockout_error_flash: Esta cuenta está actualmente bloqueada y no se puede acceder a ella
     login_not_valid_email_message: no es una dirección de email válida
-    login_notice_flash: Iniciaste sesión con éxito
+    login_notice_flash: Ha iniciado sesión con éxito
     login_page_title: Iniciar Sesión
     login_too_long_message: máximo %{login_maximum_length} caracteres
     login_too_many_bytes_message: máximo %{login_maximum_bytes} bytes
@@ -168,7 +168,7 @@ es:
     reset_password_page_title: Restablecer contraseña
     reset_password_request_button: Solicitar restablecer la contraseña
     reset_password_request_error_flash: Se ha producido un error al solicitar el restablecimiento de la contraseña
-    reset_password_request_link_text: ¿Olvidaste la contraseña?
+    reset_password_request_link_text: ¿Olvidó su contraseña?
     reset_password_request_page_title:  Solicitar Restablecer Contraseña
     same_as_current_login_message: igual al login actual
     same_as_existing_password_message: contraseña no válida, la misma que la actual
@@ -200,7 +200,7 @@ es:
     sms_request_page_title: Enviar código SMS
     sms_setup_button: Configurar el número SMS de respaldo
     sms_setup_error_flash: Error al configurar la autenticación por SMS
-    sms_setup_link_text: Configurar la autenticación de SMS respaldo
+    sms_setup_link_text: Configurar la autenticación de SMS de respaldo
     sms_setup_page_title: Configurar el número SMS de respaldo
     strftime_format: "%d/%m/%Y %H:%M:%S"
     two_factor_already_authenticated_error_flash: Ya fue autenticado a través de multifactor
@@ -220,7 +220,7 @@ es:
     unlock_account_email_recently_sent_error_flash: Recientemente se le envió un email con un enlace para desbloquear la cuenta
     unlock_account_email_subject: Desbloquear cuenta
     unlock_account_error_flash: Hubo un error al desbloquear su cuenta
-    unlock_account_explanatory_text: "<p>Esta cuenta está actualmente bloqueada. Puedes desbloquear la cuenta:</p>"
+    unlock_account_explanatory_text: "<p>Esta cuenta está actualmente bloqueada. Puede desbloquear la cuenta:</p>"
     unlock_account_notice_flash: Su cuenta ha sido desbloqueada
     unlock_account_page_title: Desbloquear cuenta
     unlock_account_request_button: Solicitar desbloqueo de cuenta
@@ -234,17 +234,17 @@ es:
     verify_account_email_sent_notice_flash: Se le ha enviado un email con un enlace para verificar su cuenta
     verify_account_email_subject: Verificar cuenta
     verify_account_error_flash: No fue posible verificar la cuenta
-    verify_account_notice_flash: Tu cuenta ha sido verificada
+    verify_account_notice_flash: Su cuenta ha sido verificada
     verify_account_page_title: Verificar Cuenta
     verify_account_resend_button: Enviar email de verificación nuevamente
     verify_account_resend_error_flash: No se puede reenviar el email de la cuenta
-    verify_account_resend_explanatory_text: "<p>Si ya no tienes el email para verificar la cuenta, puedes solicitar que te lo reenvíen:</p>"
+    verify_account_resend_explanatory_text: "<p>Si ya no tiene el email para verificar la cuenta, puede solicitar que se lo reenvíen:</p>"
     verify_account_resend_link_text: Reenviar información para verificar cuenta
     verify_login_change_button: Verificar cambio de login
     verify_login_change_duplicate_account_error_flash: No se puede cambiar el login porque ya existe una cuenta con el nuevo login
     verify_login_change_email_subject: Verificar cambio de login
     verify_login_change_error_flash: No se pudo verificar el cambio de login
-    verify_login_change_notice_flash: Tu cambio de login fue verificado
+    verify_login_change_notice_flash: Su cambio de login fue verificado
     verify_login_change_page_title: Verificar Cambio de Login
     view_recovery_codes_button: Ver códigos de recuperación de autenticación
     view_recovery_codes_error_flash: No se pueden ver los códigos de recuperación

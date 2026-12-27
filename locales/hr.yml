@@ -11,7 +11,7 @@ hr:
     attempt_to_login_to_unverified_account_error_flash: Račun u koji ste se pokušali prijaviti trenutno čeka na potvrdu
     change_login_button: Promijeni email adresu
     change_login_error_flash: Bila je greška pri mijenjanju email adrese
-    change_login_needs_verification_notice_flash: Email vam je bio poslan s linkom na potvrdu promjene email adrese
+    change_login_needs_verification_notice_flash: Poslan vam je email s linkom za potvrdu promjene email adrese
     change_login_notice_flash: Vaša email adresa je bila promijenjena
     change_login_page_title: Promjena email adrese
     change_password_button: Promijeni lozinku
@@ -189,7 +189,7 @@ hr:
     sms_disable_page_title: Onemogućavanje rezervne SMS autentikacije
     sms_invalid_code_error_flash: Greška pri autentikaciji putem SMS koda
     sms_invalid_code_message: neispravan SMS kod
-    sms_invalid_confirmation_code_error_flash: Kod za potvrdu SMS-a je neispravan ili je istekao, potrebno je ponovno postaviti SMS autentikaciju
+    sms_invalid_confirmation_code_error_flash: SMS kod za potvrdu je neispravan ili je istekao, potrebno je ponovno postaviti SMS autentikaciju
     sms_invalid_phone_message: neispravan broj telefona za SMS
     sms_lockout_error_flash: SMS autentikacija je zaključana
     sms_needs_confirmation_error_flash: SMS autentikaciju je potrebno potvrditi

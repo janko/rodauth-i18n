@@ -9,10 +9,10 @@ zh:
     already_an_account_with_this_login_message: 已存在使用此登录名的帐户
     attempt_to_create_unverified_account_error_flash: 您尝试创建的帐户当前正在等待验证
     attempt_to_login_to_unverified_account_error_flash: 您尝试登录的帐户当前正在等待验证
-    change_login_button: 更改账号
-    change_login_error_flash: 更改账号时出错
-    change_login_needs_verification_notice_flash: 已向您发送一封电子邮件，其中包含验证您更改账号的链接
-    change_login_notice_flash: 您的账号已更改
+    change_login_button: 更改登录名
+    change_login_error_flash: 更改登录名时出错
+    change_login_needs_verification_notice_flash: 已向您发送一封电子邮件，其中包含验证您登录名更改的链接
+    change_login_notice_flash: 您的登录名已更改
     change_login_page_title: 更改登录名
     change_password_button: 修改密码
     change_password_error_flash: 更改密码时出错

@@ -8,7 +8,7 @@ pt:
     add_recovery_codes_page_title: Autenticação por Códigos de Recuperação
     already_an_account_with_this_login_message: já existe uma conta com este login
     attempt_to_create_unverified_account_error_flash: A conta que tentou criar está à espera de verificação
-    attempt_to_login_to_unverified_account_error_flash: A conta que tentou aceder está à espera de verificação
+    attempt_to_login_to_unverified_account_error_flash: A conta a que tentou aceder está à espera de verificação
     change_login_button: Modificar Login
     change_login_error_flash: Houve um erro a modificar o seu login
     change_login_needs_verification_notice_flash: Foi-lhe enviado por email um link para verificar a sua modificação de login
@@ -46,7 +46,7 @@ pt:
     expired_jwt_access_token_message: token de Acesso JWT expirada
     global_logout_label: Encerrar todas as sessões activas?
     input_field_label_suffix: ''
-    invalid_jwt_format_error_message: Formato JWT inválido ou claim no Authorization header
+    invalid_jwt_format_error_message: Formato JWT ou claim inválido no Authorization header
     invalid_password_message: palavra-passe inválida
     invalid_recovery_code_error_flash: Erro ao autenticar através do código de recuperação
     invalid_recovery_code_message: Código de recuperação inválido
@@ -131,7 +131,7 @@ pt:
     password_expiration_error_flash: A sua palavra-passe expirou e precisa de ser modificada
     password_in_dictionary_message: é uma palavra num dicionário
     password_invalid_pattern_message: inclui uma sequência de caracteres comum
-    password_is_one_of_the_most_common_message: é uma das palavras-chave mais comuns
+    password_is_one_of_the_most_common_message: é uma das palavras-passe mais comuns
     password_label: Palavra-passe
     password_not_changeable_yet_error_flash: A sua palavra-passe ainda não pode ser mudada
     password_not_enough_character_groups_message: não inclui letras maiúsculas, letras minúsculas e números
@@ -140,7 +140,7 @@ pt:
     password_too_many_bytes_message: máximo %{password_maximum_bytes} bytes
     password_too_many_repeating_characters_message: contém muitos caracteres repetidos sucessivamente
     password_too_short_message: mínimo %{password_minimum_length} caracteres
-    passwords_do_not_match_message: palavras-chave não coincidem
+    passwords_do_not_match_message: palavras-passe não coincidem
     recovery_auth_button: Autenticar por Código de Recuperação
     recovery_auth_link_text: Autenticar utilizando Código de Recuperação
     recovery_auth_page_title: Insira o Código de Recuperação
@@ -169,7 +169,7 @@ pt:
     reset_password_request_button: Pedir recuperação da palavra-passe
     reset_password_request_error_flash: Houve um erro ao efectuar o pedido de recuperação de palavra-passe
     reset_password_request_link_text: Esqueceu-se da palavra-passe?
-    reset_password_request_page_title: Pedir Recuperação de Palavra-chave
+    reset_password_request_page_title: Pedir Recuperação de Palavra-passe
     same_as_current_login_message: igual ao login actual
     same_as_existing_password_message: palavra-passe inválida, igual à palavra-passe actual
     session_expiration_error_flash: Esta sessão expirou, por favor faça login novamente

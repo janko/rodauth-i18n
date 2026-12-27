@@ -238,7 +238,7 @@ it:
     verify_account_page_title: Verifica account
     verify_account_resend_button: Invia di nuovo email di verifica
     verify_account_resend_error_flash: Impossibile inviare di nuovo l'email di verifica account
-    verify_account_resend_explanatory_text: "<p>Se non disponi più dell'email per verificare l'account, puoi richiederne il rinvio:</p>"
+    verify_account_resend_explanatory_text: "<p>Se non disponi più dell'email per verificare l'account, puoi richiederne il reinvio:</p>"
     verify_account_resend_link_text: Invia di nuovo le informazioni per verificare l'account
     verify_login_change_button: Verifica modifica login
     verify_login_change_duplicate_account_error_flash: Impossibile modificare il login perché esiste già un account con il nuovo login

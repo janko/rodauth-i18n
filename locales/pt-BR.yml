@@ -46,7 +46,7 @@ pt-BR:
     expired_jwt_access_token_message: token de acesso JWT expirado
     global_logout_label: Encerrar todas as sessões ativas?
     input_field_label_suffix: ''
-    invalid_jwt_format_error_message: Formato JWT inválido ou claim no Authorization header
+    invalid_jwt_format_error_message: Formato JWT ou claim inválido no Authorization header
     invalid_password_message: senha inválida
     invalid_recovery_code_error_flash: Erro ao autenticar através do código de recuperação
     invalid_recovery_code_message: Código de recuperação inválido

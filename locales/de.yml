@@ -7,8 +7,8 @@ de:
     add_recovery_codes_heading: "<h2>Zusätzliche Wiederherstellungscodes hinzufügen</h2>"
     add_recovery_codes_page_title: Authentifizierungs-Wiederherstellungscodes
     already_an_account_with_this_login_message: bereits ein Konto mit diesem Login
-    attempt_to_create_unverified_account_error_flash: Das Konto, das Sie erstellen wollten, wartet derzeit auf die Überprüfung
-    attempt_to_login_to_unverified_account_error_flash: Das Konto, mit dem Sie versucht haben, sich anzumelden, wartet derzeit auf die Überprüfung
+    attempt_to_create_unverified_account_error_flash: Das Konto, das Sie erstellen wollten, wartet derzeit auf die Verifizierung
+    attempt_to_login_to_unverified_account_error_flash: Das Konto, mit dem Sie versucht haben, sich anzumelden, wartet derzeit auf die Verifizierung
     change_login_button: Login ändern
     change_login_error_flash: Beim Ändern Ihres Logins ist ein Fehler aufgetreten
     change_login_needs_verification_notice_flash: Es wurde eine E-Mail mit einem Link an Sie gesendet, um Ihre Login-Änderung zu bestätigen
@@ -60,7 +60,7 @@ de:
     login_error_flash: Beim Einloggen ist ein Fehler aufgetreten
     login_form_footer_links_heading: <h2 class="rodauth-login-form-footer-links-heading">Andere Optionen</h2>
     login_label: Login
-    login_lockout_error_flash: Dieses Konto ist derzeit gesperrt und kann nicht angemeldet werden
+    login_lockout_error_flash: Dieses Konto ist derzeit gesperrt, eine Anmeldung ist nicht möglich
     login_not_valid_email_message: keine gültige E-Mail-Adresse
     login_notice_flash: Sie wurden eingeloggt
     login_page_title: Anmelden
@@ -79,7 +79,7 @@ de:
     no_matching_login_message: kein passender Login
     no_matching_reset_password_key_error_flash: 'Beim Zurücksetzen Ihres Passworts ist ein Fehler aufgetreten: ungültiger oder abgelaufener Schlüssel zum Zurücksetzen des Passworts'
     no_matching_unlock_account_key_error_flash: 'Beim Entsperren Ihres Kontos ist ein Fehler aufgetreten: Ungültiger oder abgelaufener Schlüssel zum Entsperren des Kontos'
-    no_matching_verify_account_key_error_flash: 'Beim Verifizieren Ihres Kontos ist ein Fehler aufgetreten: ungültiger Verifizierungskontoschlüssel'
+    no_matching_verify_account_key_error_flash: 'Beim Verifizieren Ihres Kontos ist ein Fehler aufgetreten: Ungültiger Schlüssel zum Verifizieren des Kontos'
     no_matching_verify_login_change_key_error_flash: 'Beim Verifizieren Ihrer Login-Änderung ist ein Fehler aufgetreten: Ungültiger Schlüssel zum Verifizieren der Login-Änderung'
     non_json_request_error_message: Nur Anforderungen im JSON-Format sind zulässig
     otp_already_setup_error_flash: Sie haben die TOTP-Authentifizierung bereits eingerichtet
@@ -134,7 +134,7 @@ de:
     password_is_one_of_the_most_common_message: ist eines der häufigsten Passwörter
     password_label: Passwort
     password_not_changeable_yet_error_flash: Ihr Passwort kann noch nicht geändert werden
-    password_not_enough_character_groups_message: enthält keine Großbuchstaben, Kleinbuchstaben und Zahlen
+    password_not_enough_character_groups_message: enthält nicht sowohl Großbuchstaben als auch Kleinbuchstaben und Zahlen
     password_same_as_previous_password_message: dasselbe wie das vorherige Passwort
     password_too_many_repeating_characters_message: enthält zu viele gleiche Zeichen hintereinander
     password_too_long_message: maximal %{password_maximum_length} Zeichen
@@ -227,8 +227,8 @@ de:
     unlock_account_request_explanatory_text: "<p>Dieses Konto ist derzeit gesperrt. Sie können die Entsperrung des Kontos anfordern:</p>"
     unlock_account_request_notice_flash: Es wurde eine E-Mail mit einem Link zum Entsperren Ihres Kontos an Sie gesendet
     unlock_account_request_page_title: Kontoentsperrung anfordern
-    unverified_account_message: unbestätigtes Konto, bitte überprüfen Sie das Konto, bevor Sie sich anmelden
-    unverified_change_login_error_flash: Bitte überprüfen Sie dieses Konto, bevor Sie den Login ändern
+    unverified_account_message: nicht verifiziertes Konto, bitte verifizieren Sie das Konto, bevor Sie sich anmelden
+    unverified_change_login_error_flash: Bitte verifizieren Sie dieses Konto, bevor Sie den Login ändern
     verify_account_button: Konto verifizieren
     verify_account_email_recently_sent_error_flash: Vor Kurzem wurde Ihnen eine E-Mail mit einem Link zur Verifizierung Ihres Kontos gesendet
     verify_account_email_sent_notice_flash: Es wurde eine E-Mail mit einem Link zur Verifizierung Ihres Kontos an Sie gesendet
