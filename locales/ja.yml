@@ -19,6 +19,8 @@ ja:
     change_password_notice_flash: パスワードを変更しました
     change_password_page_title: パスワード変更
     close_account_button: アカウントを削除
+    close_account_email_body: |
+      このメールアドレスに関連付けられたアカウントが、誰か（おそらくあなた）によって削除されました。
     close_account_email_subject: アカウントが削除されました
     close_account_error_flash: アカウントの削除中にエラーが発生しました
     close_account_notice_flash: アカウントを削除しました
@@ -94,14 +96,24 @@ ja:
     otp_disable_link_text: TOTP認証を無効化
     otp_disable_notice_flash: TOTP認証が無効化されました
     otp_disable_page_title: TOTP認証の無効化
+    otp_disabled_email_body: |
+      このメールアドレスに関連付けられたアカウントのTOTP認証が、誰か（おそらくあなた）によって無効化されました。
     otp_disabled_email_subject: TOTP認証が無効化されました
     otp_invalid_auth_code_message: 無効な認証コードです
     otp_invalid_secret_message: 無効なシークレットです
+    otp_locked_out_email_body: |
+      認証に連続して失敗した回数が多すぎるため、あなたのアカウントのTOTP認証がロックアウトされました。
+      TOTPによる認証に複数回連続で成功すると、ロックを解除できます。
+
+      ロックアウトの原因となった認証の失敗に心当たりがない場合は、第三者がすでにあなたのアカウントに部分的にアクセスできる状態にあります。
+      ただし、TOTP認証を使用できないため、認証を完了できていません。
     otp_locked_out_email_subject: TOTP認証がロックアウトされました
     otp_lockout_error_flash: 多数の失敗によりTOTP認証コードの使用がロックアウトされました
     otp_provisioning_uri_label: プロビジョニングURL
     otp_secret_label: シークレット
     otp_setup_button: TOTP認証を設定
+    otp_setup_email_body: |
+      このメールアドレスに関連付けられたアカウントのTOTP認証が、誰か（おそらくあなた）によって設定されました。
     otp_setup_email_subject: TOTP認証の設定
     otp_setup_error_flash: TOTP認証の設定中にエラーが発生しました
     otp_setup_link_text: TOTP認証を設定
@@ -113,6 +125,11 @@ ja:
     otp_unlock_auth_success_notice_flash: TOTP認証に成功しました。ロック解除にはさらに認証が必要です
     otp_unlock_button: ロック解除のためTOTPで認証
     otp_unlock_consecutive_successes_label: 連続成功回数
+    otp_unlock_failed_email_body: |
+      このメールアドレスに関連付けられたアカウントのTOTP認証のロック解除が、誰か（おそらくあなた）によって試行されましたが、送信された認証コードが正しくなかったため失敗しました。
+
+      このメールの原因となった認証の失敗に心当たりがない場合は、第三者がすでにあなたのアカウントに部分的にアクセスできる状態にあります。
+      ただし、TOTP認証を使用できないため、認証を完了できていません。
     otp_unlock_failed_email_subject: TOTP認証のロック解除に失敗しました
     otp_unlock_form_footer: ''
     otp_unlock_next_auth_attempt_label: 次の認証試行可能時間
@@ -122,9 +139,13 @@ ja:
     otp_unlock_not_locked_out_error_flash: TOTP認証は現在ロックアウトされていません
     otp_unlock_page_title: TOTP認証のロック解除
     otp_unlock_required_consecutive_successes_label: ロック解除に必要な連続成功回数
+    otp_unlocked_email_body: |
+      このメールアドレスに関連付けられたアカウントのTOTP認証が、誰か（おそらくあなた）によってロック解除されました。
     otp_unlocked_email_subject: TOTP認証がロック解除されました
     otp_unlocked_notice_flash: TOTP認証がロック解除されました
     password_authentication_required_error_flash: 続行する前にパスワードを確認する必要があります
+    password_changed_email_body: |
+      このメールアドレスに関連付けられたアカウントのパスワードが、誰か（おそらくあなた）によって変更されました。
     password_changed_email_subject: パスワードが変更されました
     password_confirm_label: "%{password_label}（確認）"
     password_does_not_meet_requirements_message: 無効なパスワードです。要件を満たしていません
@@ -164,6 +185,8 @@ ja:
     reset_password_error_flash: パスワードのリセット中にエラーが発生しました
     reset_password_explanatory_text: "<p>パスワードを忘れた場合は、パスワードリセットをリクエストできます:</p>"
     reset_password_notice_flash: パスワードがリセットされました
+    reset_password_notify_email_body: |
+      このメールアドレスに関連付けられたアカウントのパスワードが、誰か（おそらくあなた）によってリセットされました。
     reset_password_notify_email_subject: パスワードリセット完了
     reset_password_page_title: パスワードリセット
     reset_password_request_button: パスワードリセットをリクエスト
@@ -252,7 +275,13 @@ ja:
     webauthn_auth_error_flash: WebAuthnを使用した認証でエラーが発生しました
     webauthn_auth_link_text: WebAuthnを使用して認証
     webauthn_auth_page_title: WebAuthnを使用して認証
+    webauthn_authenticator_added_email_body: |
+      このメールアドレスに関連付けられたアカウントに、誰か（おそらくあなた）によってWebAuthn認証器が追加されました。
+      アカウントにアクセスできるWebAuthn認証器の数: %{authenticator_count}
     webauthn_authenticator_added_email_subject: WebAuthn認証器が追加されました
+    webauthn_authenticator_removed_email_body: |
+      このメールアドレスに関連付けられたアカウントから、誰か（おそらくあなた）によってWebAuthn認証器が削除されました。
+      アカウントにアクセスできるWebAuthn認証器の数: %{authenticator_count}
     webauthn_authenticator_removed_email_subject: WebAuthn認証器が削除されました
     webauthn_duplicate_webauthn_id_message: 重複するWebAuthn IDを挿入しようとしました
     webauthn_invalid_auth_param_message: 無効なWebAuthn認証パラメータです

@@ -19,6 +19,9 @@ de:
     change_password_notice_flash: Ihr Passwort wurde geändert
     change_password_page_title: Passwort ändern
     close_account_button: Konto schließen
+    close_account_email_body: |
+      Jemand (hoffentlich Sie) hat das mit dieser E-Mail-Adresse verknüpfte
+      Konto geschlossen.
     close_account_email_subject: Konto geschlossen
     close_account_error_flash: Beim Schließen Ihres Kontos ist ein Fehler aufgetreten
     close_account_notice_flash: Ihr Konto wurde geschlossen
@@ -94,14 +97,30 @@ de:
     otp_disable_link_text: TOTP-Authentifizierung deaktivieren
     otp_disable_notice_flash: TOTP-Authentifizierung wurde deaktiviert
     otp_disable_page_title: TOTP-Authentifizierung deaktivieren
+    otp_disabled_email_body: |
+      Jemand (hoffentlich Sie) hat die TOTP-Authentifizierung für das mit
+      dieser E-Mail-Adresse verknüpfte Konto deaktiviert.
     otp_disabled_email_subject: TOTP-Authentifizierung deaktiviert
     otp_invalid_auth_code_message: Ungültiger Authentifizierungscode
     otp_invalid_secret_message: ungültiges Geheimnis
+    otp_locked_out_email_body: |
+      Die TOTP-Authentifizierung für Ihr Konto wurde wegen zu vieler
+      aufeinanderfolgender Fehlversuche gesperrt. Sie können versuchen, sie zu
+      entsperren, indem Sie sich mehrmals hintereinander erfolgreich per TOTP
+      authentifizieren.
+
+      Wenn die Fehlversuche, die zur Sperrung der TOTP-Authentifizierung
+      geführt haben, nicht von Ihnen stammen, hat bereits jemand teilweise
+      Zugriff auf Ihr Konto, kann sich aber nicht per TOTP vollständig
+      authentifizieren.
     otp_locked_out_email_subject: TOTP-Authentifizierung gesperrt
     otp_lockout_error_flash: Die Verwendung des TOTP-Authentifizierungscodes wurde aufgrund zu vieler Fehler gesperrt
     otp_provisioning_uri_label: Bereitstellungs-URL
     otp_secret_label: Geheimnis
     otp_setup_button: TOTP-Authentifizierung einrichten
+    otp_setup_email_body: |
+      Jemand (hoffentlich Sie) hat die TOTP-Authentifizierung für das mit
+      dieser E-Mail-Adresse verknüpfte Konto eingerichtet.
     otp_setup_email_subject: TOTP-Authentifizierung eingerichtet
     otp_setup_error_flash: Fehler beim Einrichten der TOTP-Authentifizierung
     otp_setup_link_text: TOTP-Authentifizierung einrichten
@@ -113,6 +132,15 @@ de:
     otp_unlock_auth_success_notice_flash: TOTP-Authentifizierung erfolgreich, zum Entsperren sind weitere erfolgreiche Authentifizierungen erforderlich
     otp_unlock_button: Zum Entsperren über TOTP authentifizieren
     otp_unlock_consecutive_successes_label: Aufeinanderfolgende erfolgreiche Authentifizierungen
+    otp_unlock_failed_email_body: |
+      Jemand (hoffentlich Sie) hat versucht, die TOTP-Authentifizierung für das
+      mit dieser E-Mail-Adresse verknüpfte Konto zu entsperren. Der Versuch ist
+      fehlgeschlagen, weil der eingegebene Authentifizierungscode nicht korrekt
+      war.
+
+      Wenn der Fehlversuch, der diese E-Mail ausgelöst hat, nicht von Ihnen
+      stammt, hat bereits jemand teilweise Zugriff auf Ihr Konto, kann sich
+      aber nicht per TOTP vollständig authentifizieren.
     otp_unlock_failed_email_subject: Entsperren der TOTP-Authentifizierung fehlgeschlagen
     otp_unlock_form_footer: ''
     otp_unlock_next_auth_attempt_label: Nächster Authentifizierungsversuch möglich ab
@@ -122,9 +150,15 @@ de:
     otp_unlock_not_locked_out_error_flash: Die TOTP-Authentifizierung ist derzeit nicht gesperrt
     otp_unlock_page_title: TOTP-Authentifizierung entsperren
     otp_unlock_required_consecutive_successes_label: Zum Entsperren erforderliche aufeinanderfolgende erfolgreiche Authentifizierungen
+    otp_unlocked_email_body: |
+      Jemand (hoffentlich Sie) hat die TOTP-Authentifizierung für das mit
+      dieser E-Mail-Adresse verknüpfte Konto entsperrt.
     otp_unlocked_email_subject: TOTP-Authentifizierung entsperrt
     otp_unlocked_notice_flash: TOTP-Authentifizierung wurde entsperrt
     password_authentication_required_error_flash: Sie müssen Ihr Passwort bestätigen, bevor Sie fortfahren
+    password_changed_email_body: |
+      Jemand (hoffentlich Sie) hat das Passwort für das mit dieser
+      E-Mail-Adresse verknüpfte Konto geändert.
     password_changed_email_subject: Passwort geändert
     password_confirm_label: "%{password_label} bestätigen"
     password_does_not_meet_requirements_message: Ungültiges Passwort, erfüllt Anforderungen nicht
@@ -164,6 +198,9 @@ de:
     reset_password_error_flash: Beim Zurücksetzen Ihres Passworts ist ein Fehler aufgetreten
     reset_password_explanatory_text: "<p>Wenn Sie Ihr Passwort vergessen haben, können Sie das Zurücksetzen des Passworts anfordern:</p>"
     reset_password_notice_flash: Ihr Passwort wurde zurückgesetzt
+    reset_password_notify_email_body: |
+      Jemand (hoffentlich Sie) hat das Passwort für das mit dieser
+      E-Mail-Adresse verknüpfte Konto zurückgesetzt.
     reset_password_notify_email_subject: Zurücksetzen des Passworts abgeschlossen
     reset_password_page_title: Passwort zurücksetzen
     reset_password_request_button: Zurücksetzen des Passworts anfordern
@@ -252,7 +289,15 @@ de:
     webauthn_auth_error_flash: Fehler bei der Authentifizierung mit WebAuthn
     webauthn_auth_link_text: Authentifizieren Sie sich mit WebAuthn
     webauthn_auth_page_title: Authentifizieren Sie sich mit WebAuthn
+    webauthn_authenticator_added_email_body: |
+      Jemand (hoffentlich Sie) hat dem mit dieser E-Mail-Adresse verknüpften
+      Konto einen WebAuthn-Authentifikator hinzugefügt. Anzahl der
+      WebAuthn-Authentifikatoren mit Zugriff auf das Konto: %{authenticator_count}
     webauthn_authenticator_added_email_subject: WebAuthn-Authentifikator hinzugefügt
+    webauthn_authenticator_removed_email_body: |
+      Jemand (hoffentlich Sie) hat einen WebAuthn-Authentifikator von dem mit
+      dieser E-Mail-Adresse verknüpften Konto entfernt. Anzahl der
+      WebAuthn-Authentifikatoren mit Zugriff auf das Konto: %{authenticator_count}
     webauthn_authenticator_removed_email_subject: WebAuthn-Authentifikator entfernt
     webauthn_duplicate_webauthn_id_message: Es wurde versucht, eine doppelte Webauthn-ID einzufügen
     webauthn_invalid_auth_param_message: Ungültiger Webauthn-Authentifizierungsparameter

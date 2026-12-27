@@ -19,6 +19,9 @@ hr:
     change_password_notice_flash: Vaša lozinka je promijenjena
     change_password_page_title: Promjena lozinke
     close_account_button: Zatvori račun
+    close_account_email_body: |
+      Netko (nadamo se vi) je zatvorio korisnički račun povezan s ovom email
+      adresom.
     close_account_email_subject: Račun je zatvoren
     close_account_error_flash: Bila je greška pri zatvaranju računa
     close_account_notice_flash: Vaš račun je zatvoren
@@ -94,14 +97,28 @@ hr:
     otp_disable_link_text: Onemogući TOTP autentikaciju
     otp_disable_notice_flash: TOTP autentikacija je onemogućena
     otp_disable_page_title: Onemogućavanje TOTP autentikacije
+    otp_disabled_email_body: |
+      Netko (nadamo se vi) je onemogućio TOTP autentikaciju za korisnički račun
+      povezan s ovom email adresom.
     otp_disabled_email_subject: TOTP autentikacija je onemogućena
     otp_invalid_auth_code_message: Neispravan autentikacijski kod
     otp_invalid_secret_message: neispravan tajni ključ
+    otp_locked_out_email_body: |
+      TOTP autentikacija za vaš korisnički račun je zaključana zbog previše
+      uzastopnih neuspjelih pokušaja. Možete je pokušati otključati tako da se
+      više puta uzastopno uspješno autenticirate putem TOTP-a.
+
+      Ako neuspjeli pokušaji zbog kojih je TOTP autentikacija zaključana nisu
+      bili vaši, to znači da netko već ima djelomičan pristup vašem korisničkom
+      računu, ali se ne može u potpunosti autenticirati putem TOTP-a.
     otp_locked_out_email_subject: TOTP autentikacija je zaključana
     otp_lockout_error_flash: Korištenje TOTP autentikacijskog koda je zaključano zbog previše neuspjelih pokušaja
     otp_provisioning_uri_label: URL za postavljanje
     otp_secret_label: Tajni ključ
     otp_setup_button: Postavi TOTP autentikaciju
+    otp_setup_email_body: |
+      Netko (nadamo se vi) je postavio TOTP autentikaciju za korisnički račun
+      povezan s ovom email adresom.
     otp_setup_email_subject: TOTP autentikacija je postavljena
     otp_setup_error_flash: Greška pri postavljanju TOTP autentikacije
     otp_setup_link_text: Postavi TOTP autentikaciju
@@ -113,6 +130,14 @@ hr:
     otp_unlock_auth_success_notice_flash: TOTP autentikacija je uspjela, za otključavanje je potrebno još uspješnih autentikacija
     otp_unlock_button: Autenticiraj se putem TOTP-a za otključavanje
     otp_unlock_consecutive_successes_label: Uzastopne uspješne autentikacije
+    otp_unlock_failed_email_body: |
+      Netko (nadamo se vi) je pokušao otključati TOTP autentikaciju za
+      korisnički račun povezan s ovom email adresom, ali nije uspio jer uneseni
+      autentikacijski kod nije bio ispravan.
+
+      Ako neuspjeli pokušaj zbog kojeg je poslan ovaj email nije bio vaš, to
+      znači da netko već ima djelomičan pristup vašem korisničkom računu, ali se
+      ne može u potpunosti autenticirati putem TOTP-a.
     otp_unlock_failed_email_subject: Otključavanje TOTP autentikacije nije uspjelo
     otp_unlock_form_footer: ''
     otp_unlock_next_auth_attempt_label: Sljedeći pokušaj autentikacije moguć je nakon
@@ -122,9 +147,15 @@ hr:
     otp_unlock_not_locked_out_error_flash: TOTP autentikacija trenutno nije zaključana
     otp_unlock_page_title: Otključavanje TOTP autentikacije
     otp_unlock_required_consecutive_successes_label: Broj uzastopnih uspješnih autentikacija potrebnih za otključavanje
+    otp_unlocked_email_body: |
+      Netko (nadamo se vi) je otključao TOTP autentikaciju za korisnički račun
+      povezan s ovom email adresom.
     otp_unlocked_email_subject: TOTP autentikacija je otključana
     otp_unlocked_notice_flash: TOTP autentikacija je otključana
     password_authentication_required_error_flash: Morate potvrditi lozinku prije nastavka
+    password_changed_email_body: |
+      Netko (nadamo se vi) je promijenio lozinku za korisnički račun povezan s
+      ovom email adresom.
     password_changed_email_subject: Lozinka je promijenjena
     password_confirm_label: Potvrda lozinke
     password_does_not_meet_requirements_message: neispravna lozinka, ne ispunjava uvjete
@@ -164,6 +195,9 @@ hr:
     reset_password_error_flash: Bila je greška pri ponovnom postavljanju lozinke
     reset_password_explanatory_text: "<p>Ako ste zaboravili lozinku, možete zatražiti njeno ponovno postavljanje:</p>"
     reset_password_notice_flash: Vaša lozinka je ponovno postavljena
+    reset_password_notify_email_body: |
+      Netko (nadamo se vi) je ponovno postavio lozinku za korisnički račun
+      povezan s ovom email adresom.
     reset_password_notify_email_subject: Lozinka je ponovno postavljena
     reset_password_page_title: Ponovno postavljanje lozinke
     reset_password_request_button: Zatraži ponovno postavljanje lozinke
@@ -252,7 +286,15 @@ hr:
     webauthn_auth_error_flash: Greška pri autentikaciji putem WebAuthna
     webauthn_auth_link_text: Autenticiraj se putem WebAuthna
     webauthn_auth_page_title: Autentikacija putem WebAuthna
+    webauthn_authenticator_added_email_body: |
+      Netko (nadamo se vi) je dodao WebAuthn autentikator korisničkom računu
+      povezanom s ovom email adresom. Broj WebAuthn autentikatora s pristupom
+      korisničkom računu: %{authenticator_count}
     webauthn_authenticator_added_email_subject: Dodan je WebAuthn autentikator
+    webauthn_authenticator_removed_email_body: |
+      Netko (nadamo se vi) je uklonio WebAuthn autentikator s korisničkog računa
+      povezanog s ovom email adresom. Broj WebAuthn autentikatora s pristupom
+      korisničkom računu: %{authenticator_count}
     webauthn_authenticator_removed_email_subject: Uklonjen je WebAuthn autentikator
     webauthn_duplicate_webauthn_id_message: pokušaj unosa već postojećeg WebAuthn ID-a
     webauthn_invalid_auth_param_message: neispravan parametar za WebAuthn autentikaciju

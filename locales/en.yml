@@ -19,6 +19,9 @@ en:
     change_password_notice_flash: Your password has been changed
     change_password_page_title: Change Password
     close_account_button: Close Account
+    close_account_email_body: |
+      Someone (hopefully you) has closed the account associated to this
+      email address.
     close_account_email_subject: Account Closed
     close_account_error_flash: There was an error closing your account
     close_account_notice_flash: Your account has been closed
@@ -94,14 +97,30 @@ en:
     otp_disable_link_text: Disable TOTP Authentication
     otp_disable_notice_flash: TOTP authentication has been disabled
     otp_disable_page_title: Disable TOTP Authentication
+    otp_disabled_email_body: |
+      Someone (hopefully you) has disabled TOTP authentication for the account
+      associated to this email address.
     otp_disabled_email_subject: TOTP Authentication Disabled
     otp_invalid_auth_code_message: Invalid authentication code
     otp_invalid_secret_message: invalid secret
+    otp_locked_out_email_body: |
+      TOTP authentication has been locked out on your account due to too many
+      consecutive authentication failures. You can attempt to unlock TOTP
+      authentication for your account by consecutively authenticating via
+      TOTP multiple times.
+
+      If you did not initiate the TOTP authentication failures that
+      caused TOTP authentication to be locked out, that means someone already
+      has partial access to your account, but is unable to use TOTP
+      authentication to fully authenticate themselves.
     otp_locked_out_email_subject: TOTP Authentication Locked Out
     otp_lockout_error_flash: TOTP authentication code use locked out due to numerous failures
     otp_provisioning_uri_label: Provisioning URL
     otp_secret_label: Secret
     otp_setup_button: Setup TOTP Authentication
+    otp_setup_email_body: |
+      Someone (hopefully you) has setup TOTP authentication for the account
+      associated to this email address.
     otp_setup_email_subject: TOTP Authentication Setup
     otp_setup_error_flash: Error setting up TOTP authentication
     otp_setup_link_text: Setup TOTP Authentication
@@ -113,6 +132,15 @@ en:
     otp_unlock_auth_success_notice_flash: TOTP successful authentication, more successful authentication needed to unlock
     otp_unlock_button: Authenticate Using TOTP to Unlock
     otp_unlock_consecutive_successes_label: Consecutive successful authentications
+    otp_unlock_failed_email_body: |
+      Someone (hopefully you) attempted to unlock TOTP authentication for the
+      account associated to this email address, but failed as the
+      authentication code submitted was not correct.
+
+      If you did not initiate the TOTP authentication failure that generated
+      this email, that means someone already has partial access to your
+      account, but is unable to use TOTP authentication to fully authenticate
+      themselves.
     otp_unlock_failed_email_subject: TOTP Authentication Unlocking Failed
     otp_unlock_form_footer: ''
     otp_unlock_next_auth_attempt_label: Can attempt next authentication after
@@ -122,9 +150,15 @@ en:
     otp_unlock_not_locked_out_error_flash: TOTP authentication is not currently locked out
     otp_unlock_page_title: Unlock TOTP Authentication
     otp_unlock_required_consecutive_successes_label: Required consecutive successful authentications to unlock
+    otp_unlocked_email_body: |
+      Someone (hopefully you) has unlocked TOTP authentication for the account
+      associated to this email address.
     otp_unlocked_email_subject: TOTP Authentication Unlocked
     otp_unlocked_notice_flash: TOTP authentication unlocked
     password_authentication_required_error_flash: You need to confirm your password before continuing
+    password_changed_email_body: |
+      Someone (hopefully you) has changed the password for the account
+      associated to this email address.
     password_changed_email_subject: Password Changed
     password_confirm_label: Confirm %{password_label}
     password_does_not_meet_requirements_message: invalid password, does not meet requirements
@@ -164,6 +198,9 @@ en:
     reset_password_error_flash: There was an error resetting your password
     reset_password_explanatory_text: "<p>If you have forgotten your password, you can request a password reset:</p>"
     reset_password_notice_flash: Your password has been reset
+    reset_password_notify_email_body: |
+      Someone (hopefully you) has reset the password for the account
+      associated to this email address.
     reset_password_notify_email_subject: Password Reset Completed
     reset_password_page_title: Reset Password
     reset_password_request_button: Request Password Reset
@@ -252,7 +289,15 @@ en:
     webauthn_auth_error_flash: Error authenticating using WebAuthn
     webauthn_auth_link_text: Authenticate Using WebAuthn
     webauthn_auth_page_title: Authenticate Using WebAuthn
+    webauthn_authenticator_added_email_body: |
+      Someone (hopefully you) has added a WebAuthn authenticator to the
+      account associated to this email address. There are now %{authenticator_count} WebAuthn
+      authenticator(s) with access to the account.
     webauthn_authenticator_added_email_subject: WebAuthn Authenticator Added
+    webauthn_authenticator_removed_email_body: |
+      Someone (hopefully you) has removed a WebAuthn authenticator from the
+      account associated to this email address. There are now %{authenticator_count} WebAuthn
+      authenticator(s) with access to the account.
     webauthn_authenticator_removed_email_subject: WebAuthn Authenticator Removed
     webauthn_duplicate_webauthn_id_message: attempt to insert duplicate webauthn id
     webauthn_invalid_auth_param_message: invalid webauthn authentication param

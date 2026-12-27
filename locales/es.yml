@@ -19,6 +19,9 @@ es:
     change_password_notice_flash: Su contraseña fue modificada
     change_password_page_title: Cambiar Contraseña
     close_account_button: Cerrar cuenta
+    close_account_email_body: |
+      Alguien (esperamos que usted) ha cerrado la cuenta asociada a esta
+      dirección de email.
     close_account_email_subject: Cuenta cerrada
     close_account_error_flash: Hubo un error al cerrar su cuenta
     close_account_notice_flash: Su cuenta fue cerrada
@@ -94,14 +97,29 @@ es:
     otp_disable_link_text: Desactivar la autenticación TOTP
     otp_disable_notice_flash: Se ha desactivado la autenticación TOTP
     otp_disable_page_title: Desactivar la autenticación TOTP
+    otp_disabled_email_body: |
+      Alguien (esperamos que usted) ha desactivado la autenticación TOTP de la
+      cuenta asociada a esta dirección de email.
     otp_disabled_email_subject: Autenticación TOTP desactivada
     otp_invalid_auth_code_message: Código de autenticación inválido
     otp_invalid_secret_message: secreto inválido
+    otp_locked_out_email_body: |
+      La autenticación TOTP de su cuenta ha sido bloqueada debido a demasiados
+      intentos fallidos consecutivos. Puede intentar desbloquearla
+      autenticándose correctamente mediante TOTP varias veces consecutivas.
+
+      Si usted no realizó los intentos fallidos que causaron el bloqueo de la
+      autenticación TOTP, significa que alguien ya tiene acceso parcial a su
+      cuenta, pero no puede usar la autenticación TOTP para autenticarse por
+      completo.
     otp_locked_out_email_subject: Autenticación TOTP bloqueada
     otp_lockout_error_flash: El uso del código de autenticación TOTP fue bloqueado debido a numerosos fallos
     otp_provisioning_uri_label: URL de Provisioning
     otp_secret_label: Secreto
     otp_setup_button: Configurar la autenticación TOTP
+    otp_setup_email_body: |
+      Alguien (esperamos que usted) ha configurado la autenticación TOTP de la
+      cuenta asociada a esta dirección de email.
     otp_setup_email_subject: Autenticación TOTP configurada
     otp_setup_error_flash: Error al configurar la autenticación TOTP
     otp_setup_link_text: Configurar la autenticación TOTP
@@ -113,6 +131,14 @@ es:
     otp_unlock_auth_success_notice_flash: Autenticación TOTP correcta, se necesitan más autenticaciones correctas para desbloquear
     otp_unlock_button: Autenticar mediante TOTP para desbloquear
     otp_unlock_consecutive_successes_label: Autenticaciones correctas consecutivas
+    otp_unlock_failed_email_body: |
+      Alguien (esperamos que usted) intentó desbloquear la autenticación TOTP de
+      la cuenta asociada a esta dirección de email, pero no lo logró porque el
+      código de autenticación enviado no era correcto.
+
+      Si usted no realizó el intento fallido que generó este email, significa
+      que alguien ya tiene acceso parcial a su cuenta, pero no puede usar la
+      autenticación TOTP para autenticarse por completo.
     otp_unlock_failed_email_subject: Error al desbloquear la autenticación TOTP
     otp_unlock_form_footer: ''
     otp_unlock_next_auth_attempt_label: Próximo intento de autenticación disponible después de
@@ -122,9 +148,15 @@ es:
     otp_unlock_not_locked_out_error_flash: La autenticación TOTP no está bloqueada actualmente
     otp_unlock_page_title: Desbloquear la autenticación TOTP
     otp_unlock_required_consecutive_successes_label: Autenticaciones correctas consecutivas necesarias para desbloquear
+    otp_unlocked_email_body: |
+      Alguien (esperamos que usted) ha desbloqueado la autenticación TOTP de la
+      cuenta asociada a esta dirección de email.
     otp_unlocked_email_subject: Autenticación TOTP desbloqueada
     otp_unlocked_notice_flash: Se ha desbloqueado la autenticación TOTP
     password_authentication_required_error_flash: Debe confirmar su contraseña antes de continuar
+    password_changed_email_body: |
+      Alguien (esperamos que usted) ha modificado la contraseña de la cuenta
+      asociada a esta dirección de email.
     password_changed_email_subject: Contraseña modificada
     password_confirm_label: Confirmar %{password_label}
     password_does_not_meet_requirements_message: contraseña no válida, no cumple los requisitos
@@ -164,6 +196,9 @@ es:
     reset_password_error_flash: Hubo un error al restablecer su contraseña
     reset_password_explanatory_text: "<p>Si ha olvidado su contraseña, puede solicitar un restablecimiento:</p>"
     reset_password_notice_flash: Su contraseña ha sido restablecida
+    reset_password_notify_email_body: |
+      Alguien (esperamos que usted) ha restablecido la contraseña de la cuenta
+      asociada a esta dirección de email.
     reset_password_notify_email_subject: Contraseña restablecida
     reset_password_page_title: Restablecer contraseña
     reset_password_request_button: Solicitar restablecer la contraseña
@@ -252,7 +287,15 @@ es:
     webauthn_auth_error_flash: Error al autenticarse usando WebAuthn
     webauthn_auth_link_text: Autenticar usando WebAuthn
     webauthn_auth_page_title: Autenticar usando WebAuthn
+    webauthn_authenticator_added_email_body: |
+      Alguien (esperamos que usted) ha agregado un autenticador WebAuthn a la
+      cuenta asociada a esta dirección de email. Número de autenticadores
+      WebAuthn con acceso a la cuenta: %{authenticator_count}
     webauthn_authenticator_added_email_subject: Autenticador WebAuthn agregado
+    webauthn_authenticator_removed_email_body: |
+      Alguien (esperamos que usted) ha eliminado un autenticador WebAuthn de la
+      cuenta asociada a esta dirección de email. Número de autenticadores
+      WebAuthn con acceso a la cuenta: %{authenticator_count}
     webauthn_authenticator_removed_email_subject: Autenticador WebAuthn eliminado
     webauthn_duplicate_webauthn_id_message: intento de ingresar un id duplicado de webauthn
     webauthn_invalid_auth_param_message: parámetro de autenticación webauthn no válido

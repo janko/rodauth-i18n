@@ -29,7 +29,7 @@ module Rodauth
     end
 
     def translate(name, default)
-      i18n_translate(name, default)
+      i18n_translate(name, default, **i18n_variables(name))
     end
 
     def i18n_locale
@@ -47,6 +47,16 @@ module Rodauth
         **i18n_options,
         **options
       )
+    end
+
+    # Returns interpolation variables for translations that need them.
+    def i18n_variables(name)
+      case name
+      when :webauthn_authenticator_added_email_body, :webauthn_authenticator_removed_email_body
+        { authenticator_count: account_webauthn_ids.length }
+      else
+        {}
+      end
     end
 
     def i18n_translation_key(name)

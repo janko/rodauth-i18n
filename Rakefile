@@ -13,15 +13,23 @@ end
 
 task :import do
   translations = {}
+  spec = Gem::Specification.find_by_name("rodauth")
 
   Rodauth::Feature.prepend Module.new {
     define_method :translatable_method do |meth, value|
       super(meth, value)
       translations[meth.to_s] = value
     end
+
+    # translatable email bodies are rendered from templates
+    define_method :email do |type, subject, opts = {}|
+      super(type, subject, opts)
+      next unless opts[:translatable]
+      body = File.read(File.join(spec.full_gem_path, "templates/#{type.to_s.tr("_", "-")}-email.str"))
+      translations["#{type}_email_body"] = body.gsub('#{rodauth.account_webauthn_ids.length}', "%{authenticator_count}")
+    end
   }
 
-  spec = Gem::Specification.find_by_name("rodauth")
   features_pattern = File.join(spec.full_gem_path, "lib/rodauth/features/*.rb")
   Dir[features_pattern].each { |path| load(path) }
 
