@@ -14,7 +14,7 @@ require "sequel/core"
 require "roda"
 require "i18n"
 
-DB = Sequel.connect("#{"jdbc:" if RUBY_ENGINE == "jruby"}sqlite::memory")
+DB = Sequel.connect("#{"jdbc:" if RUBY_ENGINE == "jruby"}sqlite::memory:")
 
 DB.create_table :accounts do
   primary_key :id
