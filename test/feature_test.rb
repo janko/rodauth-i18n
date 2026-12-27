@@ -182,22 +182,30 @@ describe "i18n feature" do
 
   it "translates email bodies" do
     rodauth do
-      enable :i18n, :close_account_email, :webauthn_modify_email
-      account_webauthn_ids { ["id1", "id2"] }
+      enable :i18n, :close_account_email
       i18n_locale { :hr }
     end
     roda do |r|
-      r.root do
-        view content: [
-          rodauth.close_account_email_body,
-          rodauth.webauthn_authenticator_added_email_body,
-          rodauth.webauthn_authenticator_removed_email_body,
-        ].join
-      end
+      r.root { view content: rodauth.close_account_email_body }
     end
 
     visit "/"
     assert_match "je zatvorio korisnički račun", page.html
+  end
+
+  it "translates WebAuthn email bodies with authenticator count" do
+    skip "webauthn gem is not supported on JRuby" if RUBY_ENGINE == "jruby"
+
+    rodauth do
+      enable :i18n, :webauthn_modify_email
+      account_webauthn_ids { ["id1", "id2"] }
+      i18n_locale { :hr }
+    end
+    roda do |r|
+      r.root { view content: rodauth.webauthn_authenticator_added_email_body + rodauth.webauthn_authenticator_removed_email_body }
+    end
+
+    visit "/"
     assert_match "je dodao WebAuthn autentikator", page.html
     assert_match "je uklonio WebAuthn autentikator", page.html
     assert_equal 2, page.html.scan("s pristupom\nkorisničkom računu: 2").size
