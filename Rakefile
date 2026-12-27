@@ -25,6 +25,13 @@ task :import do
   features_pattern = File.join(spec.full_gem_path, "lib/rodauth/features/*.rb")
   Dir[features_pattern].each { |path| load(path) }
 
+  # these are defined as regular methods in Rodauth, so we maintain them by hand
+  require "rodauth/features/i18n"
+  dynamic = Rodauth::I18n::LoginPasswordRequirementsBase
+  dynamic_keys = (dynamic.instance_methods(false) + dynamic.private_instance_methods(false)).map(&:to_s)
+  existing = YAML.load_file("locales/en.yml")["en"]["rodauth"]
+  translations.merge!(existing.slice(*dynamic_keys))
+
   translation_data = { "en" => { "rodauth" => translations.sort.to_h } }
   locale_content = YAML.dump(translation_data, line_width: 1000)
   locale_content = locale_content.split("\n", 2).last # exclude "---"

@@ -13,3 +13,10 @@ if RUBY_ENGINE == "jruby"
 else
   gem "sqlite3"
 end
+
+# optional Rodauth dependencies, needed for `rake import` to load all features
+gem "argon2"
+gem "jwt"
+gem "rotp"
+gem "rqrcode"
+gem "webauthn", platforms: :ruby # cbor dependency not supported on JRuby
