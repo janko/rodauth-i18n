@@ -19,9 +19,11 @@ it:
     change_password_notice_flash: La tua password è stata modificata
     change_password_page_title: Cambia password
     close_account_button: Chiudi account
+    close_account_email_subject: Account chiuso
     close_account_error_flash: Si è verificato un errore durante la chiusura del tuo account
     close_account_notice_flash: Il tuo account è stato chiuso
     close_account_page_title: Chiudi account
+    concurrent_password_update_message: un aggiornamento simultaneo della password ha impedito la modifica della password
     confirm_password_button: Conferma password
     confirm_password_error_flash: Si è verificato un errore durante la conferma della password
     confirm_password_link_text: Inserisci password

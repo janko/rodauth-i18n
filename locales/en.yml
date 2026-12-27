@@ -19,9 +19,11 @@ en:
     change_password_notice_flash: Your password has been changed
     change_password_page_title: Change Password
     close_account_button: Close Account
+    close_account_email_subject: Account Closed
     close_account_error_flash: There was an error closing your account
     close_account_notice_flash: Your account has been closed
     close_account_page_title: Close Account
+    concurrent_password_update_message: a concurrent password update prevented the password change
     confirm_password_button: Confirm Password
     confirm_password_error_flash: There was an error confirming your password
     confirm_password_link_text: Enter Password
@@ -134,9 +136,9 @@ en:
     password_not_changeable_yet_error_flash: Your password cannot be changed yet
     password_not_enough_character_groups_message: does not include uppercase letters, lowercase letters, and numbers
     password_same_as_previous_password_message: same as previous password
-    password_too_many_repeating_characters_message: contains too many of the same character in a row
     password_too_long_message: maximum %{password_maximum_length} characters
     password_too_many_bytes_message: maximum %{password_maximum_bytes} bytes
+    password_too_many_repeating_characters_message: contains too many of the same character in a row
     password_too_short_message: minimum %{password_minimum_length} characters
     passwords_do_not_match_message: passwords do not match
     recovery_auth_button: Authenticate via Recovery Code

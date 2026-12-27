@@ -19,9 +19,11 @@ ja:
     change_password_notice_flash: パスワードを変更しました
     change_password_page_title: パスワード変更
     close_account_button: アカウントを削除
+    close_account_email_subject: アカウントが削除されました
     close_account_error_flash: アカウントの削除中にエラーが発生しました
     close_account_notice_flash: アカウントを削除しました
     close_account_page_title: アカウントの削除
+    concurrent_password_update_message: パスワードが同時に更新されたため、パスワードを変更できませんでした
     confirm_password_button: パスワードを確認
     confirm_password_error_flash: パスワードの確認中にエラーが発生しました
     confirm_password_link_text: パスワードを入力
@@ -270,4 +272,3 @@ ja:
     webauthn_setup_link_text: WebAuthn認証を設定
     webauthn_setup_notice_flash: WebAuthn認証が設定されました
     webauthn_setup_page_title: WebAuthn認証の設定
-    

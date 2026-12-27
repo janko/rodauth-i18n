@@ -13,21 +13,23 @@ de:
     change_login_error_flash: Beim Ändern Ihres Logins ist ein Fehler aufgetreten
     change_login_needs_verification_notice_flash: Es wurde eine E-Mail mit einem Link an Sie gesendet, um Ihre Login-Änderung zu bestätigen
     change_login_notice_flash: Ihr Login wurde geändert
-    change_login_page_title: Anmeldung ändern
+    change_login_page_title: Login ändern
     change_password_button: Passwort ändern
     change_password_error_flash: Beim Ändern Ihres Passworts ist ein Fehler aufgetreten
     change_password_notice_flash: Ihr Passwort wurde geändert
     change_password_page_title: Passwort ändern
     close_account_button: Konto schließen
+    close_account_email_subject: Konto geschlossen
     close_account_error_flash: Beim Schließen Ihres Kontos ist ein Fehler aufgetreten
     close_account_notice_flash: Ihr Konto wurde geschlossen
     close_account_page_title: Konto schließen
-    Confirm_Password_Button: Passwort bestätigen
-    Confirm_password_error_flash: Beim Bestätigen Ihres Passworts ist ein Fehler aufgetreten
-    Confirm_Password_Link_Text: Geben Sie das Passwort ein
-    Confirm_password_notice_flash: Ihr Passwort wurde bestätigt
-    Confirm_password_page_title: Passwort bestätigen
-    contains_null_byte_message: enthält null Bytes
+    concurrent_password_update_message: eine gleichzeitige Passwortaktualisierung hat die Passwortänderung verhindert
+    confirm_password_button: Passwort bestätigen
+    confirm_password_error_flash: Beim Bestätigen Ihres Passworts ist ein Fehler aufgetreten
+    confirm_password_link_text: Geben Sie das Passwort ein
+    confirm_password_notice_flash: Ihr Passwort wurde bestätigt
+    confirm_password_page_title: Passwort bestätigen
+    contains_null_byte_message: enthält ein Null-Byte
     create_account_button: Konto erstellen
     create_account_error_flash: Beim Erstellen Ihres Kontos ist ein Fehler aufgetreten
     create_account_link_text: Erstellen Sie ein neues Konto
@@ -54,10 +56,10 @@ de:
     jwt_refresh_without_access_token_message: kein JWT-Zugriffstoken während der Aktualisierung bereitgestellt
     login_button: Anmelden
     login_confirm_label: "%{login_label} bestätigen"
-    login_does_not_meet_requirements_message: Ungültige Anmeldung, erfüllt Anforderungen nicht
+    login_does_not_meet_requirements_message: Ungültiger Login, erfüllt Anforderungen nicht
     login_error_flash: Beim Einloggen ist ein Fehler aufgetreten
     login_form_footer_links_heading: <h2 class="rodauth-login-form-footer-links-heading">Andere Optionen</h2>
-    login_label: Anmelden
+    login_label: Login
     login_lockout_error_flash: Dieses Konto ist derzeit gesperrt und kann nicht angemeldet werden
     login_not_valid_email_message: keine gültige E-Mail-Adresse
     login_notice_flash: Sie wurden eingeloggt
@@ -70,11 +72,11 @@ de:
     logout_notice_flash: Sie wurden abgemeldet
     logout_page_title: Abmelden
     multi_phase_login_page_title: Einloggen
-    need_password_notice_flash: Anmeldung erkannt, bitte geben Sie Ihr Passwort ein
+    need_password_notice_flash: Login erkannt, bitte geben Sie Ihr Passwort ein
     new_password_label: Neues Passwort
     no_current_sms_code_error_flash: Kein aktueller SMS-Code für dieses Konto
     no_matching_email_auth_key_error_flash: 'Bei Ihrer Anmeldung ist ein Fehler aufgetreten: Ungültiger E-Mail-Authentifizierungsschlüssel'
-    no_matching_login_message: keine passende Anmeldung
+    no_matching_login_message: kein passender Login
     no_matching_reset_password_key_error_flash: 'Beim Zurücksetzen Ihres Passworts ist ein Fehler aufgetreten: ungültiger oder abgelaufener Schlüssel zum Zurücksetzen des Passworts'
     no_matching_unlock_account_key_error_flash: 'Beim Entsperren Ihres Kontos ist ein Fehler aufgetreten: Ungültiger oder abgelaufener Schlüssel zum Entsperren des Kontos'
     no_matching_verify_account_key_error_flash: 'Beim Verifizieren Ihres Kontos ist ein Fehler aufgetreten: ungültiger Verifizierungskontoschlüssel'
@@ -92,28 +94,48 @@ de:
     otp_disable_link_text: TOTP-Authentifizierung deaktivieren
     otp_disable_notice_flash: TOTP-Authentifizierung wurde deaktiviert
     otp_disable_page_title: TOTP-Authentifizierung deaktivieren
+    otp_disabled_email_subject: TOTP-Authentifizierung deaktiviert
     otp_invalid_auth_code_message: Ungültiger Authentifizierungscode
     otp_invalid_secret_message: ungültiges Geheimnis
+    otp_locked_out_email_subject: TOTP-Authentifizierung gesperrt
     otp_lockout_error_flash: Die Verwendung des TOTP-Authentifizierungscodes wurde aufgrund zu vieler Fehler gesperrt
     otp_provisioning_uri_label: Bereitstellungs-URL
     otp_secret_label: Geheimnis
     otp_setup_button: TOTP-Authentifizierung einrichten
+    otp_setup_email_subject: TOTP-Authentifizierung eingerichtet
     otp_setup_error_flash: Fehler beim Einrichten der TOTP-Authentifizierung
     otp_setup_link_text: TOTP-Authentifizierung einrichten
     otp_setup_notice_flash: Die TOTP-Authentifizierung ist jetzt eingerichtet
     otp_setup_page_title: TOTP-Authentifizierung einrichten
+    otp_unlock_auth_deadline_passed_error_flash: Die Frist zum Entsperren der TOTP-Authentifizierung ist abgelaufen
+    otp_unlock_auth_failure_error_flash: Ungültige TOTP-Authentifizierung
+    otp_unlock_auth_not_yet_available_error_flash: Der Versuch zum Entsperren von TOTP ist noch nicht möglich
+    otp_unlock_auth_success_notice_flash: TOTP-Authentifizierung erfolgreich, zum Entsperren sind weitere erfolgreiche Authentifizierungen erforderlich
+    otp_unlock_button: Zum Entsperren über TOTP authentifizieren
+    otp_unlock_consecutive_successes_label: Aufeinanderfolgende erfolgreiche Authentifizierungen
+    otp_unlock_failed_email_subject: Entsperren der TOTP-Authentifizierung fehlgeschlagen
+    otp_unlock_form_footer: ''
+    otp_unlock_next_auth_attempt_label: Nächster Authentifizierungsversuch möglich ab
+    otp_unlock_next_auth_attempt_refresh_label: Die Seite wird automatisch aktualisiert, sobald die Authentifizierung möglich ist.
+    otp_unlock_next_auth_deadline_label: Frist für die nächste Authentifizierung
+    otp_unlock_not_available_page_title: Warten auf Entsperrung der TOTP-Authentifizierung
+    otp_unlock_not_locked_out_error_flash: Die TOTP-Authentifizierung ist derzeit nicht gesperrt
+    otp_unlock_page_title: TOTP-Authentifizierung entsperren
+    otp_unlock_required_consecutive_successes_label: Zum Entsperren erforderliche aufeinanderfolgende erfolgreiche Authentifizierungen
+    otp_unlocked_email_subject: TOTP-Authentifizierung entsperrt
+    otp_unlocked_notice_flash: TOTP-Authentifizierung wurde entsperrt
     password_authentication_required_error_flash: Sie müssen Ihr Passwort bestätigen, bevor Sie fortfahren
     password_changed_email_subject: Passwort geändert
     password_confirm_label: "%{password_label} bestätigen"
     password_does_not_meet_requirements_message: Ungültiges Passwort, erfüllt Anforderungen nicht
     password_expiration_error_flash: Ihr Passwort ist abgelaufen und muss geändert werden
     password_in_dictionary_message: ist ein Wort in einem Wörterbuch
-    password_invalid_pattern_message: enthält eine gemeinsame Zeichenfolge
+    password_invalid_pattern_message: enthält eine häufige Zeichenfolge
     password_is_one_of_the_most_common_message: ist eines der häufigsten Passwörter
     password_label: Passwort
     password_not_changeable_yet_error_flash: Ihr Passwort kann noch nicht geändert werden
     password_not_enough_character_groups_message: enthält keine Großbuchstaben, Kleinbuchstaben und Zahlen
-    password_same_as_ previous_password_message: dasselbe wie das vorherige Passwort
+    password_same_as_previous_password_message: dasselbe wie das vorherige Passwort
     password_too_many_repeating_characters_message: enthält zu viele gleiche Zeichen hintereinander
     password_too_long_message: maximal %{password_maximum_length} Zeichen
     password_too_many_bytes_message: maximal %{password_maximum_bytes} Bytes
@@ -148,7 +170,7 @@ de:
     reset_password_request_error_flash: Beim Anfordern der Passwortrücksetzung ist ein Fehler aufgetreten
     reset_password_request_link_text: Passwort vergessen?
     reset_password_request_page_title: Zurücksetzung des Passworts anfordern
-    same_as_current_login_message: wie aktuelle Anmeldung
+    same_as_current_login_message: wie aktueller Login
     same_as_existing_password_message: ungültiges Passwort, dasselbe wie aktuelles Passwort
     session_expiration_error_flash: Diese Sitzung ist abgelaufen, bitte melden Sie sich erneut an
     single_session_error_flash: Diese Sitzung wurde abgemeldet, da eine andere Sitzung aktiv wurde
@@ -180,6 +202,7 @@ de:
     sms_setup_error_flash: Fehler beim Einrichten der SMS-Authentifizierung
     sms_setup_link_text: Backup-SMS-Authentifizierung einrichten
     sms_setup_page_title: Richten Sie die SMS-Backupnummer ein
+    strftime_format: "%d.%m.%Y %H:%M:%S"
     two_factor_already_authenticated_error_flash: Sie wurden bereits mehrstufig authentifiziert
     two_factor_auth_notice_flash: Sie wurden mehrstufig authentifiziert
     two_factor_auth_page_title: Authentifizierung mit zusätzlichem Faktor
@@ -215,7 +238,7 @@ de:
     verify_account_page_title: Konto verifizieren
     verify_account_resend_button: Verifizierungs-E-Mail erneut senden
     verify_account_resend_error_flash: Die E-Mail zur Bestätigung des Kontos kann nicht erneut gesendet werden
-    verify_account_resend_explanatory_text: "<p>Wenn Sie die E-Mail-Adresse zur Bestätigung des Kontos nicht mehr haben, können Sie eine erneute Zusendung anfordern:</p>"
+    verify_account_resend_explanatory_text: "<p>Wenn Sie die E-Mail zur Bestätigung des Kontos nicht mehr haben, können Sie eine erneute Zusendung anfordern:</p>"
     verify_account_resend_link_text: Informationen zur Kontoverifizierung erneut senden
     verify_login_change_button: Login-Änderung bestätigen
     verify_login_change_duplicate_account_error_flash: Login kann nicht geändert werden, da es bereits ein Konto mit dem neuen Login gibt
@@ -229,11 +252,14 @@ de:
     webauthn_auth_error_flash: Fehler bei der Authentifizierung mit WebAuthn
     webauthn_auth_link_text: Authentifizieren Sie sich mit WebAuthn
     webauthn_auth_page_title: Authentifizieren Sie sich mit WebAuthn
+    webauthn_authenticator_added_email_subject: WebAuthn-Authentifikator hinzugefügt
+    webauthn_authenticator_removed_email_subject: WebAuthn-Authentifikator entfernt
     webauthn_duplicate_webauthn_id_message: Es wurde versucht, eine doppelte Webauthn-ID einzufügen
     webauthn_invalid_auth_param_message: Ungültiger Webauthn-Authentifizierungsparameter
     webauthn_invalid_remove_param_message: zum Entfernen muss ein gültiger Webauthn-Authentifikator ausgewählt werden
     webauthn_invalid_setup_param_message: Ungültiger Webauthn-Setup-Parameter
-    webauthn_invalid_sign_count_message: Webauthn-Anmeldeinformationen haben eine ungültige Zeichenanzahl
+    webauthn_invalid_sign_count_message: Webauthn-Anmeldeinformationen haben einen ungültigen Signaturzähler
+    webauthn_invalid_webauthn_id_message: kein Webauthn-Schlüssel mit der angegebenen ID gefunden
     webauthn_login_error_flash: Bei der Authentifizierung über WebAuthn ist ein Fehler aufgetreten
     webauthn_not_setup_error_flash: Dieses Konto wurde nicht für die WebAuthn-Authentifizierung eingerichtet
     webauthn_remove_button: Entfernen Sie den WebAuthn-Authentifikator

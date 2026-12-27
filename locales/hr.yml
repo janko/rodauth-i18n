@@ -8,25 +8,267 @@ hr:
     add_recovery_codes_page_title: Rezervni autentikacijski kodovi
     already_an_account_with_this_login_message: već postoji račun s ovom email adresom
     attempt_to_create_unverified_account_error_flash: Račun koji ste pokušali stvoriti trenutno čeka na potvrdu
-    attempt_to_login_to_unverified_account_error_flash: Račun u kojeg ste se pokušali prijaviti trenutno čeka na potvrdu
+    attempt_to_login_to_unverified_account_error_flash: Račun u koji ste se pokušali prijaviti trenutno čeka na potvrdu
     change_login_button: Promijeni email adresu
     change_login_error_flash: Bila je greška pri mijenjanju email adrese
     change_login_needs_verification_notice_flash: Email vam je bio poslan s linkom na potvrdu promjene email adrese
     change_login_notice_flash: Vaša email adresa je bila promijenjena
     change_login_page_title: Promjena email adrese
+    change_password_button: Promijeni lozinku
+    change_password_error_flash: Bila je greška pri mijenjanju lozinke
+    change_password_notice_flash: Vaša lozinka je promijenjena
+    change_password_page_title: Promjena lozinke
+    close_account_button: Zatvori račun
+    close_account_email_subject: Račun je zatvoren
+    close_account_error_flash: Bila je greška pri zatvaranju računa
+    close_account_notice_flash: Vaš račun je zatvoren
+    close_account_page_title: Zatvaranje računa
+    concurrent_password_update_message: lozinka nije promijenjena jer je istovremeno ažurirana drugdje
+    confirm_password_button: Potvrdi lozinku
+    confirm_password_error_flash: Bila je greška pri potvrđivanju lozinke
+    confirm_password_link_text: Unesi lozinku
+    confirm_password_notice_flash: Vaša lozinka je potvrđena
+    confirm_password_page_title: Potvrda lozinke
+    contains_null_byte_message: sadrži nul-bajt
     create_account_button: Stvori korisnički račun
+    create_account_error_flash: Bila je greška pri stvaranju korisničkog računa
+    create_account_link_text: Stvori novi korisnički račun
     create_account_notice_flash: Vaš korisnički račun je stvoren
     create_account_page_title: Registracija
+    email_auth_email_recently_sent_error_flash: Nedavno vam je poslan email s linkom za prijavu
+    email_auth_email_sent_notice_flash: Poslan vam je email s linkom za prijavu u vaš račun
+    email_auth_email_subject: Link za prijavu
+    email_auth_error_flash: Bila je greška pri prijavi
+    email_auth_page_title: Prijava
+    email_auth_request_button: Pošalji link za prijavu emailom
+    email_auth_request_error_flash: Bila je greška pri slanju zahtjeva za link za prijavu
+    email_subject_prefix: ''
+    expired_jwt_access_token_message: JWT pristupni token je istekao
+    global_logout_label: Odjaviti sve prijavljene sesije?
+    input_field_label_suffix: ''
+    invalid_jwt_format_error_message: neispravan JWT format ili tvrdnja (claim) u Authorization zaglavlju
+    invalid_password_message: neispravna lozinka
+    invalid_recovery_code_error_flash: Greška pri autentikaciji putem rezervnog koda
+    invalid_recovery_code_message: Neispravan rezervni kod
+    json_non_post_error_message: u JSON API-ju je korištena metoda koja nije POST
+    json_not_accepted_error_message: Nepodržano Accept zaglavlje. Mora prihvaćati "application/json" ili kompatibilnu vrstu sadržaja
+    jwt_refresh_invalid_token_message: neispravan JWT token za osvježavanje
+    jwt_refresh_without_access_token_message: JWT pristupni token nije priložen pri osvježavanju
+    login_button: Prijavi se
     login_confirm_label: Potvrda email adrese
     login_does_not_meet_requirements_message: neispravna email adresa, ne ispunjava uvjete
+    login_error_flash: Bila je greška pri prijavi
+    login_form_footer_links_heading: <h2 class="rodauth-login-form-footer-links-heading">Ostale opcije</h2>
     login_label: Email adresa
+    login_lockout_error_flash: Ovaj račun je trenutno zaključan i nije se moguće prijaviti u njega
+    login_not_valid_email_message: nije ispravna email adresa
+    login_notice_flash: Prijavljeni ste
+    login_page_title: Prijava
     login_too_long_message: najviše %{login_maximum_length} znakova
     login_too_many_bytes_message: najviše %{login_maximum_bytes} bajtova
     login_too_short_message: najmanje %{login_minimum_length} znakova
+    logins_do_not_match_message: email adrese se ne podudaraju
+    logout_button: Odjavi se
+    logout_notice_flash: Odjavljeni ste
+    logout_page_title: Odjava
+    multi_phase_login_page_title: Prijava
+    need_password_notice_flash: Email adresa je prepoznata, molimo unesite lozinku
+    new_password_label: Nova lozinka
+    no_current_sms_code_error_flash: Za ovaj račun trenutno ne postoji SMS kod
+    no_matching_email_auth_key_error_flash: 'Bila je greška pri prijavi: neispravan ključ za prijavu emailom'
+    no_matching_login_message: ne postoji račun s ovom email adresom
+    no_matching_reset_password_key_error_flash: 'Bila je greška pri ponovnom postavljanju lozinke: ključ je neispravan ili je istekao'
+    no_matching_unlock_account_key_error_flash: 'Bila je greška pri otključavanju računa: ključ je neispravan ili je istekao'
+    no_matching_verify_account_key_error_flash: 'Bila je greška pri potvrđivanju računa: neispravan ključ'
+    no_matching_verify_login_change_key_error_flash: 'Bila je greška pri potvrđivanju promjene email adrese: neispravan ključ'
+    non_json_request_error_message: Dopušteni su samo zahtjevi u JSON formatu
+    otp_already_setup_error_flash: Već ste postavili TOTP autentikaciju
+    otp_auth_button: Autenticiraj se putem TOTP-a
+    otp_auth_error_flash: Greška pri prijavi putem TOTP autentikacije
+    otp_auth_form_footer: ''
+    otp_auth_label: Autentikacijski kod
+    otp_auth_link_text: Autenticiraj se putem TOTP-a
+    otp_auth_page_title: Unos autentikacijskog koda
+    otp_disable_button: Onemogući TOTP autentikaciju
+    otp_disable_error_flash: Greška pri onemogućavanju TOTP autentikacije
+    otp_disable_link_text: Onemogući TOTP autentikaciju
+    otp_disable_notice_flash: TOTP autentikacija je onemogućena
+    otp_disable_page_title: Onemogućavanje TOTP autentikacije
+    otp_disabled_email_subject: TOTP autentikacija je onemogućena
+    otp_invalid_auth_code_message: Neispravan autentikacijski kod
+    otp_invalid_secret_message: neispravan tajni ključ
+    otp_locked_out_email_subject: TOTP autentikacija je zaključana
+    otp_lockout_error_flash: Korištenje TOTP autentikacijskog koda je zaključano zbog previše neuspjelih pokušaja
+    otp_provisioning_uri_label: URL za postavljanje
+    otp_secret_label: Tajni ključ
+    otp_setup_button: Postavi TOTP autentikaciju
+    otp_setup_email_subject: TOTP autentikacija je postavljena
+    otp_setup_error_flash: Greška pri postavljanju TOTP autentikacije
+    otp_setup_link_text: Postavi TOTP autentikaciju
+    otp_setup_notice_flash: TOTP autentikacija je postavljena
+    otp_setup_page_title: Postavljanje TOTP autentikacije
+    otp_unlock_auth_deadline_passed_error_flash: Istekao je rok za otključavanje TOTP autentikacije
+    otp_unlock_auth_failure_error_flash: Neispravna TOTP autentikacija
+    otp_unlock_auth_not_yet_available_error_flash: Pokušaj otključavanja TOTP autentikacije još nije moguć
+    otp_unlock_auth_success_notice_flash: TOTP autentikacija je uspjela, za otključavanje je potrebno još uspješnih autentikacija
+    otp_unlock_button: Autenticiraj se putem TOTP-a za otključavanje
+    otp_unlock_consecutive_successes_label: Uzastopne uspješne autentikacije
+    otp_unlock_failed_email_subject: Otključavanje TOTP autentikacije nije uspjelo
+    otp_unlock_form_footer: ''
+    otp_unlock_next_auth_attempt_label: Sljedeći pokušaj autentikacije moguć je nakon
+    otp_unlock_next_auth_attempt_refresh_label: Stranica će se automatski osvježiti kada autentikacija bude moguća.
+    otp_unlock_next_auth_deadline_label: Rok za sljedeću autentikaciju
+    otp_unlock_not_available_page_title: Potrebno je pričekati za otključavanje TOTP autentikacije
+    otp_unlock_not_locked_out_error_flash: TOTP autentikacija trenutno nije zaključana
+    otp_unlock_page_title: Otključavanje TOTP autentikacije
+    otp_unlock_required_consecutive_successes_label: Broj uzastopnih uspješnih autentikacija potrebnih za otključavanje
+    otp_unlocked_email_subject: TOTP autentikacija je otključana
+    otp_unlocked_notice_flash: TOTP autentikacija je otključana
+    password_authentication_required_error_flash: Morate potvrditi lozinku prije nastavka
+    password_changed_email_subject: Lozinka je promijenjena
     password_confirm_label: Potvrda lozinke
     password_does_not_meet_requirements_message: neispravna lozinka, ne ispunjava uvjete
+    password_expiration_error_flash: Vaša lozinka je istekla i potrebno ju je promijeniti
+    password_in_dictionary_message: je riječ iz rječnika
+    password_invalid_pattern_message: sadrži čest niz znakova
+    password_is_one_of_the_most_common_message: je jedna od najčešćih lozinki
     password_label: Lozinka
+    password_not_changeable_yet_error_flash: Vašu lozinku još nije moguće promijeniti
+    password_not_enough_character_groups_message: ne sadrži velika slova, mala slova i brojeve
+    password_same_as_previous_password_message: ista je kao prethodna lozinka
     password_too_long_message: najviše %{password_maximum_length} znakova
     password_too_many_bytes_message: najviše %{password_maximum_bytes} bajtova
+    password_too_many_repeating_characters_message: sadrži previše istih znakova zaredom
     password_too_short_message: najmanje %{password_minimum_length} znakova
-    # ...
+    passwords_do_not_match_message: lozinke se ne podudaraju
+    recovery_auth_button: Autenticiraj se putem rezervnog koda
+    recovery_auth_link_text: Autenticiraj se putem rezervnog koda
+    recovery_auth_page_title: Unos rezervnog autentikacijskog koda
+    recovery_codes_added_notice_flash: Dodani su novi rezervni autentikacijski kodovi
+    recovery_codes_label: Rezervni kod
+    recovery_codes_link_text: Prikaži rezervne autentikacijske kodove
+    recovery_codes_page_title: Pregled rezervnih autentikacijskih kodova
+    remember_button: Promijeni postavku pamćenja prijave
+    remember_disable_label: Onemogući pamćenje prijave
+    remember_error_flash: Bila je greška pri ažuriranju postavke pamćenja prijave
+    remember_forget_label: Zaboravi me
+    remember_notice_flash: Vaša postavka pamćenja prijave je ažurirana
+    remember_page_title: Promjena postavke pamćenja prijave
+    remember_remember_label: Zapamti me
+    require_login_error_flash: Molimo prijavite se za nastavak
+    resend_verify_account_page_title: Ponovno slanje emaila za potvrdu
+    reset_password_button: Postavi novu lozinku
+    reset_password_email_recently_sent_error_flash: Nedavno vam je poslan email s linkom za ponovno postavljanje lozinke
+    reset_password_email_sent_notice_flash: Poslan vam je email s linkom za ponovno postavljanje lozinke vašeg računa
+    reset_password_email_subject: Ponovno postavljanje lozinke
+    reset_password_error_flash: Bila je greška pri ponovnom postavljanju lozinke
+    reset_password_explanatory_text: "<p>Ako ste zaboravili lozinku, možete zatražiti njeno ponovno postavljanje:</p>"
+    reset_password_notice_flash: Vaša lozinka je ponovno postavljena
+    reset_password_notify_email_subject: Lozinka je ponovno postavljena
+    reset_password_page_title: Ponovno postavljanje lozinke
+    reset_password_request_button: Zatraži ponovno postavljanje lozinke
+    reset_password_request_error_flash: Bila je greška pri slanju zahtjeva za ponovno postavljanje lozinke
+    reset_password_request_link_text: Zaboravljena lozinka?
+    reset_password_request_page_title: Zahtjev za ponovno postavljanje lozinke
+    same_as_current_login_message: ista je kao trenutna email adresa
+    same_as_existing_password_message: neispravna lozinka, ista je kao trenutna lozinka
+    session_expiration_error_flash: Ova sesija je istekla, molimo prijavite se ponovno
+    single_session_error_flash: Ova sesija je odjavljena jer je druga sesija postala aktivna
+    sms_already_setup_error_flash: SMS autentikacija je već postavljena
+    sms_auth_button: Autenticiraj se putem SMS koda
+    sms_auth_link_text: Autenticiraj se putem SMS koda
+    sms_auth_page_title: Autentikacija putem SMS koda
+    sms_code_label: SMS kod
+    sms_confirm_button: Potvrdi rezervni SMS broj
+    sms_confirm_notice_flash: SMS autentikacija je postavljena
+    sms_confirm_page_title: Potvrda rezervnog SMS broja
+    sms_disable_button: Onemogući rezervnu SMS autentikaciju
+    sms_disable_error_flash: Greška pri onemogućavanju SMS autentikacije
+    sms_disable_link_text: Onemogući SMS autentikaciju
+    sms_disable_notice_flash: SMS autentikacija je onemogućena
+    sms_disable_page_title: Onemogućavanje rezervne SMS autentikacije
+    sms_invalid_code_error_flash: Greška pri autentikaciji putem SMS koda
+    sms_invalid_code_message: neispravan SMS kod
+    sms_invalid_confirmation_code_error_flash: Kod za potvrdu SMS-a je neispravan ili je istekao, potrebno je ponovno postaviti SMS autentikaciju
+    sms_invalid_phone_message: neispravan broj telefona za SMS
+    sms_lockout_error_flash: SMS autentikacija je zaključana
+    sms_needs_confirmation_error_flash: SMS autentikaciju je potrebno potvrditi
+    sms_not_setup_error_flash: SMS autentikacija još nije postavljena
+    sms_phone_label: Broj telefona
+    sms_request_button: Pošalji SMS kod
+    sms_request_notice_flash: SMS kod za autentikaciju je poslan
+    sms_request_page_title: Slanje SMS koda
+    sms_setup_button: Postavi rezervni SMS broj
+    sms_setup_error_flash: Greška pri postavljanju SMS autentikacije
+    sms_setup_link_text: Postavi rezervnu SMS autentikaciju
+    sms_setup_page_title: Postavljanje rezervnog SMS broja
+    strftime_format: "%d.%m.%Y. %H:%M:%S"
+    two_factor_already_authenticated_error_flash: Već ste prošli višefaktorsku autentikaciju
+    two_factor_auth_notice_flash: Uspješno ste prošli višefaktorsku autentikaciju
+    two_factor_auth_page_title: Autentikacija putem dodatnog faktora
+    two_factor_disable_button: Ukloni sve metode višefaktorske autentikacije
+    two_factor_disable_error_flash: Nije moguće ukloniti sve metode višefaktorske autentikacije
+    two_factor_disable_link_text: Ukloni sve metode višefaktorske autentikacije
+    two_factor_disable_notice_flash: Sve metode višefaktorske autentikacije su onemogućene
+    two_factor_disable_page_title: Uklanjanje svih metoda višefaktorske autentikacije
+    two_factor_manage_page_title: Upravljanje višefaktorskom autentikacijom
+    two_factor_need_authentication_error_flash: Morate se autenticirati putem dodatnog faktora prije nastavka
+    two_factor_not_setup_error_flash: Višefaktorska autentikacija nije postavljena za ovaj račun
+    two_factor_remove_heading: "<h2>Uklanjanje višefaktorske autentikacije</h2>"
+    two_factor_setup_heading: "<h2>Postavljanje višefaktorske autentikacije</h2>"
+    unlock_account_button: Otključaj račun
+    unlock_account_email_recently_sent_error_flash: Nedavno vam je poslan email s linkom za otključavanje računa
+    unlock_account_email_subject: Otključavanje računa
+    unlock_account_error_flash: Bila je greška pri otključavanju računa
+    unlock_account_explanatory_text: "<p>Ovaj račun je trenutno zaključan. Možete ga otključati:</p>"
+    unlock_account_notice_flash: Vaš račun je otključan
+    unlock_account_page_title: Otključavanje računa
+    unlock_account_request_button: Zatraži otključavanje računa
+    unlock_account_request_explanatory_text: "<p>Ovaj račun je trenutno zaključan. Možete zatražiti njegovo otključavanje:</p>"
+    unlock_account_request_notice_flash: Poslan vam je email s linkom za otključavanje računa
+    unlock_account_request_page_title: Zahtjev za otključavanje računa
+    unverified_account_message: nepotvrđen račun, molimo potvrdite račun prije prijave
+    unverified_change_login_error_flash: Molimo potvrdite ovaj račun prije promjene email adrese
+    verify_account_button: Potvrdi račun
+    verify_account_email_recently_sent_error_flash: Nedavno vam je poslan email s linkom za potvrdu računa
+    verify_account_email_sent_notice_flash: Poslan vam je email s linkom za potvrdu računa
+    verify_account_email_subject: Potvrda računa
+    verify_account_error_flash: Nije moguće potvrditi račun
+    verify_account_notice_flash: Vaš račun je potvrđen
+    verify_account_page_title: Potvrda računa
+    verify_account_resend_button: Ponovno pošalji email za potvrdu
+    verify_account_resend_error_flash: Nije moguće ponovno poslati email za potvrdu računa
+    verify_account_resend_explanatory_text: "<p>Ako više nemate email za potvrdu računa, možete zatražiti da vam se ponovno pošalje:</p>"
+    verify_account_resend_link_text: Ponovno pošalji podatke za potvrdu računa
+    verify_login_change_button: Potvrdi promjenu email adrese
+    verify_login_change_duplicate_account_error_flash: Nije moguće promijeniti email adresu jer već postoji račun s novom email adresom
+    verify_login_change_email_subject: Potvrda promjene email adrese
+    verify_login_change_error_flash: Nije moguće potvrditi promjenu email adrese
+    verify_login_change_notice_flash: Promjena vaše email adrese je potvrđena
+    verify_login_change_page_title: Potvrda promjene email adrese
+    view_recovery_codes_button: Prikaži rezervne autentikacijske kodove
+    view_recovery_codes_error_flash: Nije moguće prikazati rezervne kodove
+    webauthn_auth_button: Autenticiraj se putem WebAuthna
+    webauthn_auth_error_flash: Greška pri autentikaciji putem WebAuthna
+    webauthn_auth_link_text: Autenticiraj se putem WebAuthna
+    webauthn_auth_page_title: Autentikacija putem WebAuthna
+    webauthn_authenticator_added_email_subject: Dodan je WebAuthn autentikator
+    webauthn_authenticator_removed_email_subject: Uklonjen je WebAuthn autentikator
+    webauthn_duplicate_webauthn_id_message: pokušaj unosa već postojećeg WebAuthn ID-a
+    webauthn_invalid_auth_param_message: neispravan parametar za WebAuthn autentikaciju
+    webauthn_invalid_remove_param_message: morate odabrati ispravan WebAuthn autentikator za uklanjanje
+    webauthn_invalid_setup_param_message: neispravan parametar za postavljanje WebAuthna
+    webauthn_invalid_sign_count_message: WebAuthn vjerodajnica ima neispravan brojač potpisa
+    webauthn_invalid_webauthn_id_message: nije pronađen WebAuthn ključ s navedenim ID-om
+    webauthn_login_error_flash: Bila je greška pri autentikaciji putem WebAuthna
+    webauthn_not_setup_error_flash: WebAuthn autentikacija nije postavljena za ovaj račun
+    webauthn_remove_button: Ukloni WebAuthn autentikator
+    webauthn_remove_error_flash: Greška pri uklanjanju WebAuthn autentikatora
+    webauthn_remove_link_text: Ukloni WebAuthn autentikator
+    webauthn_remove_notice_flash: WebAuthn autentikator je uklonjen
+    webauthn_remove_page_title: Uklanjanje WebAuthn autentikatora
+    webauthn_setup_button: Postavi WebAuthn autentikaciju
+    webauthn_setup_error_flash: Greška pri postavljanju WebAuthn autentikacije
+    webauthn_setup_link_text: Postavi WebAuthn autentikaciju
+    webauthn_setup_notice_flash: WebAuthn autentikacija je postavljena
+    webauthn_setup_page_title: Postavljanje WebAuthn autentikacije

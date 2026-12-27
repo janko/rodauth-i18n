@@ -19,9 +19,11 @@ es:
     change_password_notice_flash: Tu contraseña fue modificada
     change_password_page_title: Cambiar Contraseña
     close_account_button: Cerrar cuenta
+    close_account_email_subject: Cuenta cerrada
     close_account_error_flash: Hubo un error al cerrar su cuenta
     close_account_notice_flash: Su cuenta fue cerrada
     close_account_page_title: Cerrar Cuenta
+    concurrent_password_update_message: una actualización simultánea de la contraseña impidió el cambio de contraseña
     confirm_password_button: Confirmar contraseña
     confirm_password_error_flash: Hubo un error al confirmar su contraseña
     confirm_password_link_text: Ingresa una contraseña
@@ -54,7 +56,7 @@ es:
     jwt_refresh_without_access_token_message: no se proporcionó ningún token de acceso JWT durante la actualización
     login_button: Iniciar sesión
     login_confirm_label: Confirmar %{login_label}
-    login_does_not_meet_requirements_message: inicio de sesión no válido, no cumple los requisitos
+    login_does_not_meet_requirements_message: login no válido, no cumple los requisitos
     login_error_flash: Hubo un error al iniciar la sesión
     login_form_footer_links_heading: <h2 class="rodauth-login-form-footer-links-heading">Otras Opciones</h2>
     login_label: Login
@@ -92,23 +94,43 @@ es:
     otp_disable_link_text: Desactivar la autenticación TOTP
     otp_disable_notice_flash: Se ha desactivado la autenticación TOTP
     otp_disable_page_title: Desactivar la autenticación TOTP
+    otp_disabled_email_subject: Autenticación TOTP desactivada
     otp_invalid_auth_code_message: Código de autenticación inválido
     otp_invalid_secret_message: secreto inválido
+    otp_locked_out_email_subject: Autenticación TOTP bloqueada
     otp_lockout_error_flash: El uso del código de autenticación TOTP fue bloqueado debido a numerosos fallos
     otp_provisioning_uri_label: URL de Provisioning
     otp_secret_label: Secreto
     otp_setup_button: Configurar la autenticación TOTP
+    otp_setup_email_subject: Autenticación TOTP configurada
     otp_setup_error_flash: Error al configurar la autenticación TOTP
     otp_setup_link_text: Configurar la autenticación TOTP
     otp_setup_notice_flash: La autenticación TOTP ya está configurada
     otp_setup_page_title: Configurar Autenticación TOTP
+    otp_unlock_auth_deadline_passed_error_flash: Ha vencido el plazo para desbloquear la autenticación TOTP
+    otp_unlock_auth_failure_error_flash: Autenticación TOTP no válida
+    otp_unlock_auth_not_yet_available_error_flash: Todavía no se puede intentar desbloquear la autenticación TOTP
+    otp_unlock_auth_success_notice_flash: Autenticación TOTP correcta, se necesitan más autenticaciones correctas para desbloquear
+    otp_unlock_button: Autenticar mediante TOTP para desbloquear
+    otp_unlock_consecutive_successes_label: Autenticaciones correctas consecutivas
+    otp_unlock_failed_email_subject: Error al desbloquear la autenticación TOTP
+    otp_unlock_form_footer: ''
+    otp_unlock_next_auth_attempt_label: Próximo intento de autenticación disponible después de
+    otp_unlock_next_auth_attempt_refresh_label: La página se actualizará automáticamente cuando sea posible autenticarse.
+    otp_unlock_next_auth_deadline_label: Fecha límite para la próxima autenticación
+    otp_unlock_not_available_page_title: Debe esperar para desbloquear la autenticación TOTP
+    otp_unlock_not_locked_out_error_flash: La autenticación TOTP no está bloqueada actualmente
+    otp_unlock_page_title: Desbloquear la autenticación TOTP
+    otp_unlock_required_consecutive_successes_label: Autenticaciones correctas consecutivas necesarias para desbloquear
+    otp_unlocked_email_subject: Autenticación TOTP desbloqueada
+    otp_unlocked_notice_flash: Se ha desbloqueado la autenticación TOTP
     password_authentication_required_error_flash: Debe confirmar su contraseña antes de continuar
     password_changed_email_subject: Contraseña modificada
     password_confirm_label: Confirmar %{password_label}
     password_does_not_meet_requirements_message: contraseña no válida, no cumple los requisitos
     password_expiration_error_flash: Su contraseña ha caducado y necesita ser cambiada
     password_in_dictionary_message: es una palabra en un diccionario
-    password_invalid_pattern_message: incluye una secuencia caracteres común
+    password_invalid_pattern_message: incluye una secuencia de caracteres común
     password_is_one_of_the_most_common_message: es una de las contraseñas más comunes
     password_label: Contraseña
     password_not_changeable_yet_error_flash: Todavía no se puede cambiar la contraseña
@@ -142,6 +164,7 @@ es:
     reset_password_error_flash: Hubo un error al restablecer su contraseña
     reset_password_explanatory_text: "<p>Si ha olvidado su contraseña, puede solicitar un restablecimiento:</p>"
     reset_password_notice_flash: Su contraseña ha sido restablecida
+    reset_password_notify_email_subject: Contraseña restablecida
     reset_password_page_title: Restablecer contraseña
     reset_password_request_button: Solicitar restablecer la contraseña
     reset_password_request_error_flash: Se ha producido un error al solicitar el restablecimiento de la contraseña
@@ -179,6 +202,7 @@ es:
     sms_setup_error_flash: Error al configurar la autenticación por SMS
     sms_setup_link_text: Configurar la autenticación de SMS respaldo
     sms_setup_page_title: Configurar el número SMS de respaldo
+    strftime_format: "%d/%m/%Y %H:%M:%S"
     two_factor_already_authenticated_error_flash: Ya fue autenticado a través de multifactor
     two_factor_auth_notice_flash: Ha sido autenticado a través de multifactor
     two_factor_auth_page_title: Autenticar usando un factor adicional
@@ -204,7 +228,7 @@ es:
     unlock_account_request_notice_flash: Se le ha enviado un email con un enlace para desbloquear su cuenta
     unlock_account_request_page_title: Solicitar Desbloqueo de Cuenta
     unverified_account_message: cuenta no verificada, verifique la cuenta antes de iniciar sesión
-    unverified_change_login_error_flash: Verifique esta cuenta antes de cambiar el inicio de sesión
+    unverified_change_login_error_flash: Verifique esta cuenta antes de cambiar el login
     verify_account_button: Verificar cuenta
     verify_account_email_recently_sent_error_flash: Recientemente se le envió un email con un enlace para verificar su cuenta
     verify_account_email_sent_notice_flash: Se le ha enviado un email con un enlace para verificar su cuenta
@@ -228,11 +252,14 @@ es:
     webauthn_auth_error_flash: Error al autenticarse usando WebAuthn
     webauthn_auth_link_text: Autenticar usando WebAuthn
     webauthn_auth_page_title: Autenticar usando WebAuthn
+    webauthn_authenticator_added_email_subject: Autenticador WebAuthn agregado
+    webauthn_authenticator_removed_email_subject: Autenticador WebAuthn eliminado
     webauthn_duplicate_webauthn_id_message: intento de ingresar un id duplicado de webauthn
     webauthn_invalid_auth_param_message: parámetro de autenticación webauthn no válido
     webauthn_invalid_remove_param_message: debe seleccionar un autenticador webauthn válido para eliminar
-    webauthn_invalid_setup_param_message: parámetro de configuración de webathn no válido
-    webauthn_invalid_sign_count_message: credencial webauthn tiene un recuento de signos no válido
+    webauthn_invalid_setup_param_message: parámetro de configuración de webauthn no válido
+    webauthn_invalid_sign_count_message: credencial webauthn tiene un contador de firmas no válido
+    webauthn_invalid_webauthn_id_message: no se encontró ninguna clave webauthn con el id indicado
     webauthn_login_error_flash: Hubo un error al autenticarse a través de WebAuthn
     webauthn_not_setup_error_flash: Esta cuenta no se ha configurado para la autenticación WebAuthn
     webauthn_remove_button: Eliminar el autenticador WebAuthn

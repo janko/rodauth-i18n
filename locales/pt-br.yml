@@ -19,9 +19,11 @@ pt-br:
     change_password_notice_flash: Sua senha foi alterada
     change_password_page_title: Alterar senha
     close_account_button: Fechar conta
+    close_account_email_subject: Conta fechada
     close_account_error_flash: Houve um erro ao fechar sua conta
     close_account_notice_flash: Sua conta foi fechada
     close_account_page_title: Fechar conta
+    concurrent_password_update_message: uma atualização simultânea da senha impediu a alteração
     confirm_password_button: Confirmar senha
     confirm_password_error_flash: Houve um erro ao confirmar sua senha
     confirm_password_link_text: Digite a senha
@@ -63,6 +65,7 @@ pt-br:
     login_notice_flash: Login realizado com sucesso
     login_page_title: Login
     login_too_long_message: máximo %{login_maximum_length} caracteres
+    login_too_many_bytes_message: máximo %{login_maximum_bytes} bytes
     login_too_short_message: mínimo %{login_minimum_length} caracteres
     logins_do_not_match_message: os logins não conferem
     logout_button: Encerrar sessão
@@ -90,16 +93,37 @@ pt-br:
     otp_disable_error_flash: Erro ao desativar autenticação TOTP
     otp_disable_link_text: Desativar Autenticação TOTP
     otp_disable_notice_flash: Autenticação TOTP foi desativada
+    otp_disable_page_title: Desativar Autenticação TOTP
+    otp_disabled_email_subject: Autenticação TOTP desativada
     otp_invalid_auth_code_message: Código de autenticação inválido
     otp_invalid_secret_message: segredo inválido
+    otp_locked_out_email_subject: Autenticação TOTP bloqueada
     otp_lockout_error_flash: Código de autenticação TOTP foi bloqueado devido a várias tentativas falhadas
     otp_provisioning_uri_label: URL de Provisionamento
     otp_secret_label: Segredo
     otp_setup_button: Configurar Autenticação TOTP
+    otp_setup_email_subject: Autenticação TOTP configurada
     otp_setup_error_flash: Erro ao configurar autenticação TOTP
     otp_setup_link_text: Configurar Autenticação TOTP
     otp_setup_notice_flash: Autenticação TOTP está configurada
     otp_setup_page_title: Configurar Autenticação TOTP
+    otp_unlock_auth_deadline_passed_error_flash: O prazo para desbloquear a autenticação TOTP expirou
+    otp_unlock_auth_failure_error_flash: Autenticação TOTP inválida
+    otp_unlock_auth_not_yet_available_error_flash: Ainda não é possível tentar desbloquear a autenticação TOTP
+    otp_unlock_auth_success_notice_flash: Autenticação TOTP bem-sucedida, são necessárias mais autenticações bem-sucedidas para desbloquear
+    otp_unlock_button: Autenticar utilizando TOTP para desbloquear
+    otp_unlock_consecutive_successes_label: Autenticações consecutivas bem-sucedidas
+    otp_unlock_failed_email_subject: Falha ao desbloquear a autenticação TOTP
+    otp_unlock_form_footer: ''
+    otp_unlock_next_auth_attempt_label: Próxima tentativa de autenticação disponível após
+    otp_unlock_next_auth_attempt_refresh_label: A página será atualizada automaticamente quando for possível autenticar.
+    otp_unlock_next_auth_deadline_label: Prazo para a próxima autenticação
+    otp_unlock_not_available_page_title: Você precisa aguardar para desbloquear a autenticação TOTP
+    otp_unlock_not_locked_out_error_flash: A autenticação TOTP não está bloqueada no momento
+    otp_unlock_page_title: Desbloquear Autenticação TOTP
+    otp_unlock_required_consecutive_successes_label: Autenticações consecutivas bem-sucedidas necessárias para desbloquear
+    otp_unlocked_email_subject: Autenticação TOTP desbloqueada
+    otp_unlocked_notice_flash: Autenticação TOTP foi desbloqueada
     password_authentication_required_error_flash: Você precisa confirmar sua senha para continuar
     password_changed_email_subject: Senha alterada
     password_confirm_label: Confirmar %{password_label}
@@ -112,6 +136,8 @@ pt-br:
     password_not_changeable_yet_error_flash: Sua senha ainda não pode ser alterada
     password_not_enough_character_groups_message: não inclui letras maiúsculas, letras minúsculas e números
     password_same_as_previous_password_message: igual à senha anterior
+    password_too_long_message: máximo %{password_maximum_length} caracteres
+    password_too_many_bytes_message: máximo %{password_maximum_bytes} bytes
     password_too_many_repeating_characters_message: contém muitos caracteres repetidos sucessivamente
     password_too_short_message: mínimo %{password_minimum_length} caracteres
     passwords_do_not_match_message: as senhas não conferem
@@ -138,6 +164,7 @@ pt-br:
     reset_password_error_flash: Houve um erro ao redefinir sua senha
     reset_password_explanatory_text: "<p>Se você esqueceu sua senha, pode solicitar uma redefinição:</p>"
     reset_password_notice_flash: Sua senha foi redefinida
+    reset_password_notify_email_subject: Senha redefinida
     reset_password_page_title: Redefinir senha
     reset_password_request_button: Solicitar redefinição de senha
     reset_password_request_error_flash: Houve um erro ao solicitar a redefinição de senha
@@ -175,6 +202,7 @@ pt-br:
     sms_setup_error_flash: Erro ao configurar autenticação através de SMS
     sms_setup_link_text: Configurar Autenticação SMS de Backup
     sms_setup_page_title: Configurar número SMS de Backup
+    strftime_format: "%d/%m/%Y %H:%M:%S"
     two_factor_already_authenticated_error_flash: Você já foi autenticado através de autenticação multifator
     two_factor_auth_notice_flash: Você foi autenticado através de autenticação multifator
     two_factor_auth_page_title: Autenticar utilizando um fator adicional
@@ -224,11 +252,14 @@ pt-br:
     webauthn_auth_error_flash: Erro ao autenticar com WebAuthn
     webauthn_auth_link_text: Autenticar com WebAuthn
     webauthn_auth_page_title: Autenticar com WebAuthn
+    webauthn_authenticator_added_email_subject: Autenticador WebAuthn adicionado
+    webauthn_authenticator_removed_email_subject: Autenticador WebAuthn removido
     webauthn_duplicate_webauthn_id_message: tentativa de adicionar um ID webauthn duplicado
     webauthn_invalid_auth_param_message: parâmetro de autenticação webauthn inválido
     webauthn_invalid_remove_param_message: você deve selecionar um autenticador webauthn válido para remover
     webauthn_invalid_setup_param_message: parâmetro de configuração webauthn inválido
     webauthn_invalid_sign_count_message: credencial webauthn tem um sign count inválido
+    webauthn_invalid_webauthn_id_message: nenhuma chave webauthn encontrada com o ID fornecido
     webauthn_login_error_flash: Houve um erro ao autenticar utilizando WebAuthn
     webauthn_not_setup_error_flash: Essa conta não foi configurada para autenticação WebAuthn
     webauthn_remove_button: Remover Autenticador WebAuthn

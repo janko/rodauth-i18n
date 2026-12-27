@@ -12,19 +12,21 @@ fr:
     change_login_button: Modifier l'identifiant
     change_login_error_flash: Erreur lors de la modification de votre identifiant
     change_login_needs_verification_notice_flash: Un email vous a été envoyé avec un lien pour vérifier votre modification d'identifiant
-    change_login_notice_flash: Votre identifiant a été modifié 
+    change_login_notice_flash: Votre identifiant a été modifié
     change_login_page_title: Modifier l'identifiant
     change_password_button: Modifier le mot de passe
     change_password_error_flash: Erreur lors de la modification de votre mot de passe
     change_password_notice_flash: Votre mot de passe a été modifié
     change_password_page_title: Modifier le mot de passe
     close_account_button: Supprimer le compte
+    close_account_email_subject: Compte supprimé
     close_account_error_flash: Erreur lors de la suppression de votre compte
     close_account_notice_flash: Votre compte a été supprimé
     close_account_page_title: Supprimer le compte
+    concurrent_password_update_message: une mise à jour simultanée du mot de passe a empêché sa modification
     confirm_password_button: Confirmer le mot de passe
     confirm_password_error_flash: Erreur lors de la confirmation du mot de passe
-    confirm_password_link_text: Entrez votre mot de passe 
+    confirm_password_link_text: Entrez votre mot de passe
     confirm_password_notice_flash: Votre mot de passe a été confirmé
     confirm_password_page_title: Confirmer le mot de passe
     contains_null_byte_message: contient un byte nul
@@ -33,16 +35,16 @@ fr:
     create_account_link_text: Créer un compte
     create_account_notice_flash: Votre compte a été créé
     create_account_page_title: Créer un nouveau compte
-    email_auth_email_recently_sent_error_flash: Un email vous a été envoyé avec un lien pour vous connecter
+    email_auth_email_recently_sent_error_flash: Un email vous a récemment été envoyé avec un lien pour vous connecter
     email_auth_email_sent_notice_flash: Un email vous a été envoyé avec un lien pour accéder à votre compte
     email_auth_email_subject: Lien de connexion
     email_auth_error_flash: Erreur lors de la connexion
     email_auth_page_title: Connexion
-    email_auth_request_button: Enovyer un lien de connexion par email
+    email_auth_request_button: Envoyer un lien de connexion par email
     email_auth_request_error_flash: Erreur lors de la demande d'un lien de connexion par email
     email_subject_prefix: ''
     expired_jwt_access_token_message: jeton d'accès JWT expiré
-    global_logout_label: Déconnecter tous les sessions connectées ?
+    global_logout_label: Déconnecter toutes les sessions connectées ?
     input_field_label_suffix: ''
     invalid_jwt_format_error_message: format JWT invalide ou problème dans l'en-tête Authorization
     invalid_password_message: mot de passe erroné
@@ -57,7 +59,7 @@ fr:
     login_does_not_meet_requirements_message: identifiant invalide, ne répond pas aux exigences
     login_error_flash: Erreur lors de la connexion
     login_form_footer_links_heading: <h2 class="rodauth-login-form-footer-links-heading">Options supplémentaires</h2>
-    login_label: Se connecter
+    login_label: Identifiant
     login_lockout_error_flash: Ce compte est actuellement verrouillé et inaccessible
     login_not_valid_email_message: n'est pas une adresse mail valide
     login_notice_flash: Vous êtes connecté(e)
@@ -80,8 +82,8 @@ fr:
     no_matching_verify_account_key_error_flash: 'Erreur lors de la vérification du compte: clé de vérification erronée'
     no_matching_verify_login_change_key_error_flash: "Erreur lors de la vérification de la modification de l'identifiant: clé erronée"
     non_json_request_error_message: Seules les requêtes au format JSON sont autorisées
-    otp_already_setup_error_flash: Vous avec déjà activé l'authentification à deux facteurs
-    otp_auth_button: Utiliser l'authentification à deux facteurs 
+    otp_already_setup_error_flash: Vous avez déjà activé l'authentification à deux facteurs
+    otp_auth_button: Utiliser l'authentification à deux facteurs
     otp_auth_error_flash: Erreur lors de l'authentification à deux facteurs
     otp_auth_form_footer: ''
     otp_auth_label: Code d'authentification
@@ -92,16 +94,36 @@ fr:
     otp_disable_link_text: Désactiver l'authentification à deux facteurs
     otp_disable_notice_flash: L'authentification à deux facteurs est désactivée
     otp_disable_page_title: Désactiver l'authentification à deux facteurs
+    otp_disabled_email_subject: Authentification à deux facteurs désactivée
     otp_invalid_auth_code_message: Code d'authentification erroné
     otp_invalid_secret_message: secret erroné
+    otp_locked_out_email_subject: Authentification à deux facteurs verrouillée
     otp_lockout_error_flash: Utilisation du code d'authentification bloqué à cause d'un nombre d'essais trop important
     otp_provisioning_uri_label: Url de Provisioning
     otp_secret_label: Secret
     otp_setup_button: Activer l'authentification à deux facteurs
+    otp_setup_email_subject: Authentification à deux facteurs activée
     otp_setup_error_flash: Erreur lors de l'activation de l'authentification à deux facteurs
     otp_setup_link_text: Activer l'authentification à deux facteurs
     otp_setup_notice_flash: Authentification à deux facteurs activée
     otp_setup_page_title: Activer l'authentification à deux facteurs
+    otp_unlock_auth_deadline_passed_error_flash: Le délai pour déverrouiller l'authentification à deux facteurs est dépassé
+    otp_unlock_auth_failure_error_flash: Échec de l'authentification à deux facteurs
+    otp_unlock_auth_not_yet_available_error_flash: La tentative de déverrouillage de l'authentification à deux facteurs n'est pas encore possible
+    otp_unlock_auth_success_notice_flash: Authentification à deux facteurs réussie, d'autres authentifications réussies sont nécessaires pour le déverrouillage
+    otp_unlock_button: S'authentifier pour déverrouiller l'authentification à deux facteurs
+    otp_unlock_consecutive_successes_label: Authentifications consécutives réussies
+    otp_unlock_failed_email_subject: Échec du déverrouillage de l'authentification à deux facteurs
+    otp_unlock_form_footer: ''
+    otp_unlock_next_auth_attempt_label: Prochaine tentative d'authentification possible après
+    otp_unlock_next_auth_attempt_refresh_label: La page s'actualisera automatiquement lorsque l'authentification sera possible.
+    otp_unlock_next_auth_deadline_label: Date limite pour la prochaine authentification
+    otp_unlock_not_available_page_title: Veuillez patienter pour déverrouiller l'authentification à deux facteurs
+    otp_unlock_not_locked_out_error_flash: L'authentification à deux facteurs n'est pas verrouillée actuellement
+    otp_unlock_page_title: Déverrouiller l'authentification à deux facteurs
+    otp_unlock_required_consecutive_successes_label: Authentifications consécutives réussies requises pour le déverrouillage
+    otp_unlocked_email_subject: Authentification à deux facteurs déverrouillée
+    otp_unlocked_notice_flash: L'authentification à deux facteurs a été déverrouillée
     password_authentication_required_error_flash: Vous devez confirmer votre mot de passe pour continuer
     password_changed_email_subject: Mot de passe modifié
     password_confirm_label: Confirmer %{password_label}
@@ -116,7 +138,7 @@ fr:
     password_same_as_previous_password_message: identique au mot de passe précédent
     password_too_many_repeating_characters_message: contient trop de caractères consécutifs identiques
     password_too_long_message: "%{password_maximum_length} caractères maximum"
-    password_too_many_bytes_message: "%{password_maximum_bytes} bytes maximium"
+    password_too_many_bytes_message: "%{password_maximum_bytes} bytes maximum"
     password_too_short_message: "%{password_minimum_length} caractères minimum"
     passwords_do_not_match_message: les mots de passe ne correspondent pas
     recovery_auth_button: Authentification par code de récupération
@@ -136,12 +158,13 @@ fr:
     require_login_error_flash: Veuillez vous identifier pour continuer
     resend_verify_account_page_title: Renvoyer email de vérification
     reset_password_button: Réinitialiser mot de passe
-    reset_password_email_recently_sent_error_flash: Un email vous a été envoyé avec un lien pour réinitialiser votre mot de passe
+    reset_password_email_recently_sent_error_flash: Un email vous a récemment été envoyé avec un lien pour réinitialiser votre mot de passe
     reset_password_email_sent_notice_flash: Un email vous a été envoyé avec un lien pour réinitialiser le mot de passe de votre compte
     reset_password_email_subject: Réinitialiser mot de passe
     reset_password_error_flash: Erreur lors de la réinitialisation du mot de passe
     reset_password_explanatory_text: "<p>Si vous avez oublié votre mot de passe, vous pouvez le réinitialiser:</p>"
     reset_password_notice_flash: Votre mot de passe a été réinitialisé
+    reset_password_notify_email_subject: Mot de passe réinitialisé
     reset_password_page_title: Réinitialiser mot de passe
     reset_password_request_button: Demande de réinitialisation de mot de passe
     reset_password_request_error_flash: Erreur lors de la demande de réinitialisation de mot de passe
@@ -150,7 +173,7 @@ fr:
     same_as_current_login_message: identique à l'identifiant actuel
     same_as_existing_password_message: mot de passe erroné, identique au mot de passe actuel
     session_expiration_error_flash: Cette session a expiré, veuillez vous reconnecter
-    single_session_error_flash: Cette session a été déconnecté car une autre session a été créée.
+    single_session_error_flash: Cette session a été déconnectée car une autre session a été créée.
     sms_already_setup_error_flash: L'authentification SMS a déjà été activée
     sms_auth_button: Se connecter par SMS
     sms_auth_link_text: Se connecter avec le code reçu par SMS
@@ -179,6 +202,7 @@ fr:
     sms_setup_error_flash: Erreur lors de l'activation de l'authentification par SMS
     sms_setup_link_text: Activer l'authentification par SMS de secours
     sms_setup_page_title: Ajouter numéro de téléphone de secours
+    strftime_format: "%d/%m/%Y %H:%M:%S"
     two_factor_already_authenticated_error_flash: Vous avez déjà été authentifié avec l'authentification multi-facteur
     two_factor_auth_notice_flash: Vous avez été authentifié avec l'authentification multi-facteur
     two_factor_auth_page_title: S'authentifier avec un facteur supplémentaire
@@ -193,7 +217,7 @@ fr:
     two_factor_remove_heading: "<h2>Désactiver l'authentification multi-facteur</h2>"
     two_factor_setup_heading: "<h2>Activer l'authentification multi-facteur</h2>"
     unlock_account_button: Déverrouiller le compte
-    unlock_account_email_recently_sent_error_flash: Un email vous a été envoyé avec un lien pour déverrouiller votre compte
+    unlock_account_email_recently_sent_error_flash: Un email vous a récemment été envoyé avec un lien pour déverrouiller votre compte
     unlock_account_email_subject: Déverrouiller le compte
     unlock_account_error_flash: Erreur lors du déverrouillage du compte
     unlock_account_explanatory_text: "<p>Ce compte est verrouillé. Vous pouvez le déverrouiller:</p>"
@@ -206,11 +230,11 @@ fr:
     unverified_account_message: compte non vérifié, veuillez vérifier votre compte avant de vous connecter.
     unverified_change_login_error_flash: Veuillez vérifier votre compte avant de changer l'identifiant
     verify_account_button: Vérifier le compte
-    verify_account_email_recently_sent_error_flash: Un email vous a été envoyé avec un lien pour vérifier votre compte
+    verify_account_email_recently_sent_error_flash: Un email vous a récemment été envoyé avec un lien pour vérifier votre compte
     verify_account_email_sent_notice_flash: Un email vous a été envoyé avec un lien pour vérifier votre compte
     verify_account_email_subject: Vérifier le compte
     verify_account_error_flash: Impossible de vérifier le compte
-    verify_account_notice_flash: Votre compte a été verifié
+    verify_account_notice_flash: Votre compte a été vérifié
     verify_account_page_title: Vérifier le compte
     verify_account_resend_button: Renvoyer l'email de vérification
     verify_account_resend_error_flash: Impossible de renvoyer l'email de vérification
@@ -224,15 +248,18 @@ fr:
     verify_login_change_page_title: Vérifier le changement d'identifiant
     view_recovery_codes_button: Afficher les codes de récupération
     view_recovery_codes_error_flash: Impossible d'afficher les codes de récupération
-    webauthn_auth_button: S'authentifier en utilisant WebAuthn 
+    webauthn_auth_button: S'authentifier en utilisant WebAuthn
     webauthn_auth_error_flash: Erreur lors de l'authentification avec WebAuthn
-    webauthn_auth_link_text: S'authentifier en utilisant WebAuthn 
-    webauthn_auth_page_title: S'authentifier en utilisant WebAuthn 
+    webauthn_auth_link_text: S'authentifier en utilisant WebAuthn
+    webauthn_auth_page_title: S'authentifier en utilisant WebAuthn
+    webauthn_authenticator_added_email_subject: Authentificateur WebAuthn ajouté
+    webauthn_authenticator_removed_email_subject: Authentificateur WebAuthn supprimé
     webauthn_duplicate_webauthn_id_message: tentative d’insérer un double de l’identifiant WebAuthn
     webauthn_invalid_auth_param_message: paramètre d'authentification WebAuthn erroné
     webauthn_invalid_remove_param_message: doit sélectionner un authentifiant valide pour supprimer
     webauthn_invalid_setup_param_message: paramètre WebAuthn non valide
-    webauthn_invalid_sign_count_message: le mot de passe WebAuthn n’est pas valide
+    webauthn_invalid_sign_count_message: le compteur de signatures de la clé WebAuthn n'est pas valide
+    webauthn_invalid_webauthn_id_message: aucune clé WebAuthn trouvée avec l'identifiant fourni
     webauthn_login_error_flash: Erreur lors de l'authentification WebAuthn
     webauthn_not_setup_error_flash: Ce compte n'a pas activé l'authentification WebAuthn
     webauthn_remove_button: Désactiver l'authentification WebAuthn

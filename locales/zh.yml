@@ -6,7 +6,7 @@ zh:
     add_recovery_codes_error_flash: 无法添加恢复代码
     add_recovery_codes_heading: "<h2>添加其他恢复代码</h2>"
     add_recovery_codes_page_title: 身份验证恢复代码
-    already_an_account_with_this_login_message: 已经是具有此登录名的帐户
+    already_an_account_with_this_login_message: 已存在使用此登录名的帐户
     attempt_to_create_unverified_account_error_flash: 您尝试创建的帐户当前正在等待验证
     attempt_to_login_to_unverified_account_error_flash: 您尝试登录的帐户当前正在等待验证
     change_login_button: 更改账号
@@ -19,9 +19,11 @@ zh:
     change_password_notice_flash: 您的密码已更改
     change_password_page_title: 修改密码
     close_account_button: 关闭帐户
+    close_account_email_subject: 帐户已关闭
     close_account_error_flash: 关闭您的帐户时出错
     close_account_notice_flash: 您的帐户已关闭
     close_account_page_title: 关闭帐户
+    concurrent_password_update_message: 密码同时被更新，导致此次密码更改失败
     confirm_password_button: 确认密码
     confirm_password_error_flash: 确认密码时出错
     confirm_password_link_text: 输入密码
@@ -54,31 +56,31 @@ zh:
     jwt_refresh_without_access_token_message: 刷新期间未提供JWT访问令牌
     login_button: 登录
     login_confirm_label: 确认%{login_label}
-    login_does_not_meet_requirements_message: 登录无效，不符合要求
+    login_does_not_meet_requirements_message: 登录名无效，不符合要求
     login_error_flash: 登录时出错
     login_form_footer_links_heading: <h2 class="rodauth-login-form-footer-links-heading">其他选项</h2>
-    login_label: 登录
+    login_label: 登录名
     login_lockout_error_flash: 此帐户当前已锁定，无法登录
     login_not_valid_email_message: 不是有效的电子邮件地址
     login_notice_flash: 您已登录
     login_page_title: 登录
-    login_too_long_message: 最多%{login_maxium_length}个字符
-    login_too_many_bytes_message: 最大%{login_maxium_bytes}字节
-    login_too_short_message: 最少%{login_minium_length}个字符
+    login_too_long_message: 最多%{login_maximum_length}个字符
+    login_too_many_bytes_message: 最大%{login_maximum_bytes}字节
+    login_too_short_message: 最少%{login_minimum_length}个字符
     logins_do_not_match_message: 登录名不匹配
     logout_button: 注销
     logout_notice_flash: 您已注销
     logout_page_title: 注销
     multi_phase_login_page_title: 登录
-    need_password_notice_flash: 登录已识别，请输入密码
+    need_password_notice_flash: 登录名已识别，请输入密码
     new_password_label: 新密码
     no_current_sms_code_error_flash: 没有此帐户的当前短信代码
     no_matching_email_auth_key_error_flash: '登录时出错：电子邮件身份验证密钥无效'
-    no_matching_login_message: 没有匹配的登录
+    no_matching_login_message: 没有匹配的登录名
     no_matching_reset_password_key_error_flash: '重置密码时出错：密码重置密钥无效或过期'
     no_matching_unlock_account_key_error_flash: '解锁帐户时出错：解锁帐户密钥无效或过期'
     no_matching_verify_account_key_error_flash: '验证帐户时出错：验证帐户密钥无效'
-    no_matching_verify_login_change_key_error_flash: '验证登录更改时出错：验证登录更改密钥无效'
+    no_matching_verify_login_change_key_error_flash: '验证登录名更改时出错：验证登录名更改密钥无效'
     non_json_request_error_message: 仅允许JSON格式请求
     otp_already_setup_error_flash: 您已经设置了TOTP身份验证
     otp_auth_button: 使用TOTP进行身份验证
@@ -92,31 +94,51 @@ zh:
     otp_disable_link_text: 禁用TOTP身份验证
     otp_disable_notice_flash: TOTP身份验证已禁用
     otp_disable_page_title: 禁用TOTP身份验证
+    otp_disabled_email_subject: TOTP身份验证已禁用
     otp_invalid_auth_code_message: 身份验证代码无效
     otp_invalid_secret_message: 无效的密钥
+    otp_locked_out_email_subject: TOTP身份验证已锁定
     otp_lockout_error_flash: 由于多次失败，TOTP认证代码使用被锁定
     otp_provisioning_uri_label: 设置URL
     otp_secret_label: 密钥
     otp_setup_button: 设置TOTP身份验证
+    otp_setup_email_subject: TOTP身份验证已设置
     otp_setup_error_flash: 设置TOTP身份验证时出错
     otp_setup_link_text: 设置TOTP身份验证
     otp_setup_notice_flash: TOTP身份验证现在已设置
     otp_setup_page_title: 设置TOTP身份验证
+    otp_unlock_auth_deadline_passed_error_flash: 已超过解锁TOTP身份验证的截止时间
+    otp_unlock_auth_failure_error_flash: TOTP身份验证无效
+    otp_unlock_auth_not_yet_available_error_flash: 目前还不能尝试解锁TOTP
+    otp_unlock_auth_success_notice_flash: TOTP身份验证成功，还需要更多次成功验证才能解锁
+    otp_unlock_button: 使用TOTP进行身份验证以解锁
+    otp_unlock_consecutive_successes_label: 连续成功验证次数
+    otp_unlock_failed_email_subject: TOTP身份验证解锁失败
+    otp_unlock_form_footer: ''
+    otp_unlock_next_auth_attempt_label: 下次可尝试验证的时间
+    otp_unlock_next_auth_attempt_refresh_label: 可以进行身份验证时，页面将自动刷新。
+    otp_unlock_next_auth_deadline_label: 下次验证的截止时间
+    otp_unlock_not_available_page_title: 需等待才能解锁TOTP身份验证
+    otp_unlock_not_locked_out_error_flash: TOTP身份验证当前未锁定
+    otp_unlock_page_title: 解锁TOTP身份验证
+    otp_unlock_required_consecutive_successes_label: 解锁所需的连续成功验证次数
+    otp_unlocked_email_subject: TOTP身份验证已解锁
+    otp_unlocked_notice_flash: TOTP身份验证已解锁
     password_authentication_required_error_flash: 继续之前，您需要确认密码
     password_changed_email_subject: 密码已更改
     password_confirm_label: 确认%{password_label}
     password_does_not_meet_requirements_message: 密码无效，不符合要求
     password_expiration_error_flash: 您的密码已过期，需要更改
     password_in_dictionary_message: 是字典里的一个单词
-    password_invalid_pattern_message: 包括公共字符序列
+    password_invalid_pattern_message: 包含常见字符序列
     password_is_one_of_the_most_common_message: 是最常见的密码之一
     password_label: 密码
-    password_not_changeable_yet_error_flash: 您的密码尚未更改
+    password_not_changeable_yet_error_flash: 您的密码目前还不能更改
     password_not_enough_character_groups_message: 不包括大写字母、小写字母和数字
     password_same_as_previous_password_message: 与以前的密码相同
-    password_too_many_repeating_characters_message: 一行中包含太多相同的字符
-    password_too_long_message: 最多%{password_maxium_length}个字符
-    password_too_many_bytes_message: 最大%{password_maxium_bytes}字节
+    password_too_many_repeating_characters_message: 包含过多连续的相同字符
+    password_too_long_message: 最多%{password_maximum_length}个字符
+    password_too_many_bytes_message: 最大%{password_maximum_bytes}字节
     password_too_short_message: 最少%{password_minimum_length}个字符
     passwords_do_not_match_message: 密码不匹配
     recovery_auth_button: 通过恢复代码进行身份验证
@@ -148,7 +170,7 @@ zh:
     reset_password_request_error_flash: 请求重置密码时出错
     reset_password_request_link_text: 忘记密码？
     reset_password_request_page_title: 请求密码重置
-    same_as_current_login_message: 与当前登录相同
+    same_as_current_login_message: 与当前登录名相同
     same_as_existing_password_message: 无效密码，与当前密码相同
     session_expiration_error_flash: 此会话已过期，请重新登录
     single_session_error_flash: 此会话已注销，因为另一个会话已激活
@@ -180,6 +202,7 @@ zh:
     sms_setup_error_flash: 设置SMS身份验证时出错
     sms_setup_link_text: 设置备份SMS身份验证
     sms_setup_page_title: 设置SMS备份号码
+    strftime_format: "%Y-%m-%d %H:%M:%S"
     two_factor_already_authenticated_error_flash: 您已通过双因子身份验证
     two_factor_auth_notice_flash: 您已通过双因子身份验证
     two_factor_auth_page_title: 使用双因子进行身份验证
@@ -217,23 +240,26 @@ zh:
     verify_account_resend_error_flash: 无法重新发送验证帐户电子邮件
     verify_account_resend_explanatory_text: "<p>如果您不再有验证帐户的电子邮件，您可以请求将其重新发送给您：</p>"
     verify_account_resend_link_text: 重新发送验证帐户信息
-    verify_login_change_button: 验证登录更改
+    verify_login_change_button: 验证登录名更改
     verify_login_change_duplicate_account_error_flash: 无法更改登录名，因为已存在具有新登录名的帐户
-    verify_login_change_email_subject: 验证登录更改
-    verify_login_change_error_flash: 无法验证登录更改
-    verify_login_change_notice_flash: 您的登录更改已验证
-    verify_login_change_page_title: 验证登录更改
+    verify_login_change_email_subject: 验证登录名更改
+    verify_login_change_error_flash: 无法验证登录名更改
+    verify_login_change_notice_flash: 您的登录名更改已验证
+    verify_login_change_page_title: 验证登录名更改
     view_recovery_codes_button: 查看身份验证恢复代码
     view_recovery_codes_error_flash: 无法查看恢复代码
     webauthn_auth_button: 使用WebAuthn进行身份验证
     webauthn_auth_error_flash: 使用WebAuthn进行身份验证时出错
     webauthn_auth_link_text: 使用WebAuthn进行身份验证
     webauthn_auth_page_title: 使用WebAuthn进行身份验证
+    webauthn_authenticator_added_email_subject: 已添加WebAuthn身份验证器
+    webauthn_authenticator_removed_email_subject: 已删除WebAuthn身份验证器
     webauthn_duplicate_webauthn_id_message: 尝试插入重复的webauthn id
     webauthn_invalid_auth_param_message: 无效的webauthn身份验证参数
     webauthn_invalid_remove_param_message: 必须选择要删除的有效webauthn验证器
     webauthn_invalid_setup_param_message: 无效的webauthn设置参数
     webauthn_invalid_sign_count_message: webauthn凭据的签名计数无效
+    webauthn_invalid_webauthn_id_message: 未找到具有给定id的webauthn密钥
     webauthn_login_error_flash: 通过WebAuthn进行身份验证时出错
     webauthn_not_setup_error_flash: 尚未为WebAuthn身份验证设置此帐户
     webauthn_remove_button: 删除WebAuthn身份验证器
