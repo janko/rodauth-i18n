@@ -1,4 +1,4 @@
-pt-br:
+pt-BR:
   rodauth:
     account_expiration_error_flash: Não é possível acessar essa conta, pois ela expirou
     active_sessions_error_flash: Essa sessão foi encerrada
